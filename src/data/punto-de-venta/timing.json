@@ -1,0 +1,375 @@
+{
+ "fps": 30,
+ "total": 159.496,
+ "frames": 4785,
+ "intro": {
+  "dur": 5,
+  "voz": {
+   "archivo": "intro.wav",
+   "desde": 1.4,
+   "duracion": 3.650113
+  }
+ },
+ "outro": {
+  "desde": 154.496,
+  "dur": 5
+ },
+ "segmentos": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "texto": "El punto de venta está en Ventas, en la opción Punto de venta. En el mismo menú están los cierres y los gastos de caja.",
+   "desde": 5,
+   "dur": 7.783,
+   "srcDesde": 0.421,
+   "srcHasta": 8.609,
+   "vel": 1.052,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "menu.wav",
+    "desde": 5.2,
+    "duracion": 7.233379
+   }
+  },
+  {
+   "id": "equipo",
+   "capitulo": "La caja de este equipo",
+   "texto": "La primera vez, Greener pregunta en qué caja está esta computadora. Se elige una sola vez: desde ahí, todo lo que se cobre aquí cae en el turno de esa caja, lo cobre quien lo cobre.",
+   "desde": 12.783,
+   "dur": 11.854,
+   "srcDesde": 8.609,
+   "srcHasta": 20.518,
+   "vel": 1.005,
+   "zoom": 1.3,
+   "zoomPrevio": 1,
+   "foco": {
+    "x": 720,
+    "y": 380
+   },
+   "voz": {
+    "archivo": "equipo.wav",
+    "desde": 12.983,
+    "duracion": 11.304036
+   }
+  },
+  {
+   "id": "abrir",
+   "capitulo": "Abrir la caja",
+   "texto": "Para empezar el día, abre la caja con su fondo: el efectivo con el que arranca la gaveta. Ese fondo se suma a lo que debería haber al cerrar, así que cuéntalo bien.",
+   "desde": 24.637,
+   "dur": 10.461,
+   "srcDesde": 20.518,
+   "srcHasta": 31.034,
+   "vel": 1.005,
+   "zoom": 1.3,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "x": 720,
+    "y": 400
+   },
+   "voz": {
+    "archivo": "abrir.wav",
+    "desde": 24.837,
+    "duracion": 9.91102
+   }
+  },
+  {
+   "id": "productos",
+   "capitulo": "Vender",
+   "texto": "Toca los productos para agregarlos, o búscalos por nombre y escanea su código de barras. Las categorías de arriba filtran el catálogo.",
+   "desde": 35.098,
+   "dur": 8.983,
+   "srcDesde": 31.034,
+   "srcHasta": 46.846,
+   "vel": 1.76,
+   "zoom": 1.1,
+   "zoomPrevio": 1.3,
+   "foco": null,
+   "voz": {
+    "archivo": "productos.wav",
+    "desde": 35.298,
+    "duracion": 8.433152
+   }
+  },
+  {
+   "id": "lineas",
+   "capitulo": null,
+   "texto": "Con más y menos cambias la cantidad. Tocando el precio eliges otra lista de precios, y con desc. das un descuento, que queda registrado en el documento.",
+   "desde": 44.082,
+   "dur": 10.854,
+   "srcDesde": 46.846,
+   "srcHasta": 57.758,
+   "vel": 1.005,
+   "zoom": 1.35,
+   "zoomPrevio": 1.1,
+   "foco": {
+    "x": 340,
+    "y": 260
+   },
+   "voz": {
+    "archivo": "lineas.wav",
+    "desde": 44.282,
+    "duracion": 10.30449
+   }
+  },
+  {
+   "id": "cliente",
+   "capitulo": null,
+   "texto": "Sin cliente se emite Factura a consumidor final. Si eliges un cliente con NRC, Greener propone el Crédito Fiscal. Por eso el cliente se elige antes de cobrar.",
+   "desde": 54.936,
+   "dur": 11.267,
+   "srcDesde": 57.758,
+   "srcHasta": 69.078,
+   "vel": 1.005,
+   "zoom": 1.35,
+   "zoomPrevio": 1.35,
+   "foco": {
+    "x": 300,
+    "y": 640
+   },
+   "voz": {
+    "archivo": "cliente.wav",
+    "desde": 55.136,
+    "duracion": 10.717188
+   }
+  },
+  {
+   "id": "cobrar",
+   "capitulo": "Cobrar",
+   "texto": "Presiona Cobrar, o la tecla Enter. El efectivo viene con el monto exacto. Si el cliente paga con un billete más grande, tócalo y Greener calcula el cambio. Para tarjeta, toca la tarjeta y elige la terminal; también puedes dividir el pago.",
+   "desde": 66.203,
+   "dur": 16.32,
+   "srcDesde": 69.078,
+   "srcHasta": 85.462,
+   "vel": 1.004,
+   "zoom": 1.2,
+   "zoomPrevio": 1.35,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "cobrar.wav",
+    "desde": 66.403,
+    "duracion": 15.769932
+   }
+  },
+  {
+   "id": "cobrada",
+   "capitulo": null,
+   "texto": "Listo: la venta se cobra y el documento se emite en el mismo momento. Aquí ves el cambio para el cliente, y puedes ver o imprimir el ticket.",
+   "desde": 82.523,
+   "dur": 9.33,
+   "srcDesde": 85.462,
+   "srcHasta": 96.795,
+   "vel": 1.215,
+   "zoom": 1.3,
+   "zoomPrevio": 1.2,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "cobrada.wav",
+    "desde": 82.723,
+    "duracion": 8.779864
+   }
+  },
+  {
+   "id": "gasto",
+   "capitulo": "Gastos de caja",
+   "texto": "Si pagas algo con dinero de la caja, regístralo como gasto desde el menú de la caja, con su monto y su motivo. El motivo es obligatorio: cuando falta dinero, es lo primero que se revisa. Los retiros a la bóveda los registra un supervisor.",
+   "desde": 91.853,
+   "dur": 15.568,
+   "srcDesde": 96.795,
+   "srcHasta": 112.425,
+   "vel": 1.004,
+   "zoom": 1.3,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "gasto.wav",
+    "desde": 92.053,
+    "duracion": 15.01805
+   }
+  },
+  {
+   "id": "resumen",
+   "capitulo": "Resumen del turno",
+   "texto": "En el resumen del turno ves el fondo, lo vendido en efectivo, los gastos y lo que debería haber en la gaveta.",
+   "desde": 107.421,
+   "dur": 6.891,
+   "srcDesde": 121.007,
+   "srcHasta": 127.955,
+   "vel": 1.008,
+   "zoom": 1.15,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "y": 300
+   },
+   "voz": {
+    "archivo": "resumen.wav",
+    "desde": 107.621,
+    "duracion": 6.341451
+   }
+  },
+  {
+   "id": "contar",
+   "capitulo": "Cerrar la caja",
+   "texto": "Al final del día, cierra la caja. Cuenta cuántos billetes y monedas hay de cada valor, y el total se calcula solo. Las tarjetas no se cuentan: se comparan con el cierre de cada terminal.",
+   "desde": 114.313,
+   "dur": 12.782,
+   "srcDesde": 127.955,
+   "srcHasta": 140.8,
+   "vel": 1.005,
+   "zoom": 1.25,
+   "zoomPrevio": 1.15,
+   "foco": {
+    "x": 720,
+    "y": 420
+   },
+   "voz": {
+    "archivo": "contar.wav",
+    "desde": 114.513,
+    "duracion": 12.231882
+   }
+  },
+  {
+   "id": "resultado",
+   "capitulo": null,
+   "texto": "Al cerrar, Greener te dice si la caja cuadró, si faltó o si sobró, y pide explicar la diferencia. Si el cajero no tiene permiso de ver lo esperado, cuenta a ciegas: así el conteo es un control de verdad.",
+   "desde": 127.094,
+   "dur": 13.382,
+   "srcDesde": 140.8,
+   "srcHasta": 154.237,
+   "vel": 1.004,
+   "zoom": 1.3,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "resultado.wav",
+    "desde": 127.294,
+    "duracion": 12.831882
+   }
+  },
+  {
+   "id": "gerencia",
+   "capitulo": "Cierres de caja",
+   "texto": "Gerencia ve todos los turnos en Cierres de caja: qué caja faltó, cuál quedó sin explicar y cuál se cerró a la fuerza.",
+   "desde": 140.476,
+   "dur": 7.524,
+   "srcDesde": 156.87,
+   "srcHasta": 164.455,
+   "vel": 1.008,
+   "zoom": 1.12,
+   "zoomPrevio": 1.3,
+   "foco": null,
+   "voz": {
+    "archivo": "gerencia.wav",
+    "desde": 140.676,
+    "duracion": 6.97424
+   }
+  },
+  {
+   "id": "cierre",
+   "capitulo": null,
+   "texto": "Si tienes dudas, en el menú de la caja está la opción Ayuda, con todo explicado y este video.",
+   "desde": 148.001,
+   "dur": 6.496,
+   "srcDesde": 164.455,
+   "srcHasta": 171.919,
+   "vel": 1.149,
+   "zoom": 1,
+   "zoomPrevio": 1.12,
+   "foco": null,
+   "voz": {
+    "archivo": "cierre.wav",
+    "desde": 148.201,
+    "duracion": 5.945578
+   }
+  }
+ ],
+ "clics": [
+  7.176,
+  8.98,
+  11.101,
+  14.167,
+  16.983,
+  18.88,
+  28.113,
+  32.779,
+  35.838,
+  36.822,
+  37.845,
+  38.906,
+  39.874,
+  40.771,
+  42.447,
+  43.791,
+  46.557,
+  58.41,
+  61.563,
+  67.485,
+  71.077,
+  84.142,
+  91.157,
+  93.926,
+  95.81,
+  97.828,
+  100.063,
+  104.176,
+  115.229,
+  118.71,
+  120.649,
+  122.598,
+  128.738,
+  136.761
+ ],
+ "teclas": [],
+ "capitulos": [
+  {
+   "t": 5,
+   "label": "Dónde está"
+  },
+  {
+   "t": 12,
+   "label": "La caja de este equipo"
+  },
+  {
+   "t": 24,
+   "label": "Abrir la caja"
+  },
+  {
+   "t": 35,
+   "label": "Vender"
+  },
+  {
+   "t": 66,
+   "label": "Cobrar"
+  },
+  {
+   "t": 91,
+   "label": "Gastos de caja"
+  },
+  {
+   "t": 107,
+   "label": "Resumen del turno"
+  },
+  {
+   "t": 114,
+   "label": "Cerrar la caja"
+  },
+  {
+   "t": 140,
+   "label": "Cierres de caja"
+  }
+ ]
+}

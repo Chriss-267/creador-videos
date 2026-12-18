@@ -1,0 +1,579 @@
+{
+ "fps": 30,
+ "total": 269.725,
+ "frames": 8092,
+ "intro": {
+  "dur": 5,
+  "voz": {
+   "archivo": "intro.wav",
+   "desde": 1.4,
+   "duracion": 2.7922
+  }
+ },
+ "outro": {
+  "desde": 264.725,
+  "dur": 5,
+  "voz": null
+ },
+ "segmentos": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "texto": "Para entrar, abre el menú de arriba, y en la lista elige Restaurante. Ahí están sus pantallas: el mapa de mesas, las cuentas, el cobro, la configuración y los reportes. Empieza por el mapa.",
+   "desde": 5,
+   "dur": 13.81,
+   "srcDesde": 0.414,
+   "srcHasta": 14.224,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "menu.wav",
+    "desde": 5.2,
+    "duracion": 13.198821
+   }
+  },
+  {
+   "id": "mapa",
+   "capitulo": "El mapa de mesas",
+   "texto": "Este es el mapa de tu restaurante. Arriba cambias de área: Terraza o Salón. Cada mesa tiene su color: verde es libre, y rojo es ocupada. Abajo ves cuántas hay de cada estado.",
+   "desde": 18.81,
+   "dur": 13.05,
+   "srcDesde": 16.827,
+   "srcHasta": 29.877,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "mapa.wav",
+    "desde": 19.01,
+    "duracion": 12.491247
+   }
+  },
+  {
+   "id": "abrir",
+   "capitulo": "Abrir una mesa",
+   "texto": "Para atender una mesa libre, tócala. Se abre su panel. Presiona Abrir cuenta nueva.",
+   "desde": 31.86,
+   "dur": 6.647,
+   "srcDesde": 29.877,
+   "srcHasta": 36.524,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "abrir.wav",
+    "desde": 32.06,
+    "duracion": 6.584308
+   }
+  },
+  {
+   "id": "catalogo",
+   "capitulo": "Tomar la orden",
+   "texto": "Aquí está el catálogo, con la foto de cada platillo. Escribe en el buscador el nombre del platillo, o elige una categoría arriba, como Carnes.",
+   "desde": 38.507,
+   "dur": 9.924,
+   "srcDesde": 38.212,
+   "srcHasta": 48.136,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "catalogo.wav",
+    "desde": 38.707,
+    "duracion": 9.372154
+   }
+  },
+  {
+   "id": "agregar",
+   "capitulo": null,
+   "texto": "Para agregar un platillo, tócalo: un churrasco. Si lo tocas otra vez, suma otro. Ahora, una limonada. A la derecha va quedando la cuenta.",
+   "desde": 48.431,
+   "dur": 11.377,
+   "srcDesde": 49.235,
+   "srcHasta": 60.612,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "agregar.wav",
+    "desde": 48.631,
+    "duracion": 10.823764
+   }
+  },
+  {
+   "id": "indicacion",
+   "capitulo": null,
+   "texto": "Para ajustar un platillo, tócalo en la cuenta: cambias su cantidad, o dejas una indicación para cocina, por ejemplo, sin cebolla. Esa nota sale impresa en la comanda.",
+   "desde": 59.808,
+   "dur": 11.656,
+   "srcDesde": 60.612,
+   "srcHasta": 72.268,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "indicacion.wav",
+    "desde": 60.008,
+    "duracion": 11.039909
+   }
+  },
+  {
+   "id": "enviar",
+   "capitulo": "Enviar a cocina",
+   "texto": "Cuando el pedido está listo, presiona Enviar a cocina. La comanda sale en la impresora de la cocina o de la barra, según tus rutas de impresión. Después vuelves al mapa, y la mesa queda en rojo.",
+   "desde": 71.464,
+   "dur": 12.908,
+   "srcDesde": 72.268,
+   "srcHasta": 85.176,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "enviar.wav",
+    "desde": 71.664,
+    "duracion": 12.299909
+   }
+  },
+  {
+   "id": "cuentas",
+   "capitulo": "Cuentas abiertas",
+   "texto": "Para ver todas las cuentas abiertas, presiona Cuentas. Aparece cada una con su mesa, su mesero, la hora y el total. Filtra por mesa o por mostrador, o busca con Control B.",
+   "desde": 84.372,
+   "dur": 12.756,
+   "srcDesde": 85.176,
+   "srcHasta": 97.932,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cuentas.wav",
+    "desde": 84.572,
+    "duracion": 12.138367
+   }
+  },
+  {
+   "id": "agregar-mas",
+   "capitulo": "Agregar más platillos",
+   "texto": "Si el cliente pide algo más, abre su cuenta desde aquí. Agrega una cerveza. Lo que ya salió a cocina queda marcado con su hora, y lo nuevo aparece como Sin enviar.",
+   "desde": 97.128,
+   "dur": 11.426,
+   "srcDesde": 97.932,
+   "srcHasta": 109.358,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "agregar-mas.wav",
+    "desde": 97.328,
+    "duracion": 10.812063
+   }
+  },
+  {
+   "id": "cobrar",
+   "capitulo": "Cobrar",
+   "texto": "Para cobrar, presiona Cobrar. Si hay platillos sin enviar, Greener te avisa. Si ya se entregaron, elige Solo cobrar. Si no, elige Enviar y cobrar.",
+   "desde": 108.554,
+   "dur": 11.399,
+   "srcDesde": 109.358,
+   "srcHasta": 120.757,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cobrar.wav",
+    "desde": 108.754,
+    "duracion": 11.290476
+   }
+  },
+  {
+   "id": "cobro-platillos",
+   "capitulo": null,
+   "texto": "Esta es la pantalla de cobro. Si desmarcas un platillo, cobras solo lo marcado: así divides la cuenta.",
+   "desde": 119.953,
+   "dur": 7.724,
+   "srcDesde": 121.889,
+   "srcHasta": 129.613,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cobro-platillos.wav",
+    "desde": 120.153,
+    "duracion": 7.107029
+   }
+  },
+  {
+   "id": "cobro-cargos",
+   "capitulo": null,
+   "texto": "Abajo están los cargos. La propina del diez por ciento viene marcada: tócala para quitarla, y otra vez para ponerla. Debajo, los descuentos: elige uno, como Empleado.",
+   "desde": 127.677,
+   "dur": 12.611,
+   "srcDesde": 129.613,
+   "srcHasta": 142.224,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cobro-cargos.wav",
+    "desde": 127.877,
+    "duracion": 12.006939
+   }
+  },
+  {
+   "id": "documento",
+   "capitulo": null,
+   "texto": "En Documento eliges qué emitir: Factura, Crédito fiscal, o un ticket interno, que no es documento tributario.",
+   "desde": 140.288,
+   "dur": 7.873,
+   "srcDesde": 143.426,
+   "srcHasta": 151.299,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "documento.wav",
+    "desde": 140.488,
+    "duracion": 7.307528
+   }
+  },
+  {
+   "id": "pago",
+   "capitulo": null,
+   "texto": "Para pagar, presiona Cobrar y elige la forma de pago: efectivo, tarjeta o transferencia. En efectivo, toca el monto que te dan, y Greener calcula el cambio.",
+   "desde": 148.161,
+   "dur": 11.242,
+   "srcDesde": 151.299,
+   "srcHasta": 162.541,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "pago.wav",
+    "desde": 148.361,
+    "duracion": 10.634104
+   }
+  },
+  {
+   "id": "listo",
+   "capitulo": null,
+   "texto": "Confirma el cobro. Greener registra la venta, y listo: ves el cambio para el cliente, y puedes ver el ticket. Al cerrar, vuelves al mapa, con la mesa libre.",
+   "desde": 159.403,
+   "dur": 11.655,
+   "srcDesde": 162.541,
+   "srcHasta": 174.196,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "listo.wav",
+    "desde": 159.603,
+    "duracion": 11.041678
+   }
+  },
+  {
+   "id": "llevar",
+   "capitulo": "Para llevar y mostrador",
+   "texto": "Para vender sin mesa, presiona Para llevar, escribe el nombre del cliente, si quieres, y abre la cuenta. Toca un platillo: sale marcado para llevar. Para cobrar al momento, usa Venta de mostrador.",
+   "desde": 171.058,
+   "dur": 13.913,
+   "srcDesde": 175.275,
+   "srcHasta": 189.188,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "llevar.wav",
+    "desde": 171.258,
+    "duracion": 13.35102
+   }
+  },
+  {
+   "id": "anular-abrir",
+   "capitulo": "Anular",
+   "texto": "Para anular un platillo que ya salió a cocina, abre la cuenta de su mesa.",
+   "desde": 184.971,
+   "dur": 5.115,
+   "srcDesde": 193.52,
+   "srcHasta": 198.635,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "anular-abrir.wav",
+    "desde": 185.171,
+    "duracion": 4.54458
+   }
+  },
+  {
+   "id": "anular-platillo",
+   "capitulo": null,
+   "texto": "Ahora toca el platillo. Se abre su detalle, y ahí eliges Quitar. Pide un motivo, y solo lo hace quien tiene el permiso. Queda anotado en la bitácora, con tu nombre.",
+   "desde": 190.086,
+   "dur": 12.215,
+   "srcDesde": 199.763,
+   "srcHasta": 211.978,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "anular-platillo.wav",
+    "desde": 190.286,
+    "duracion": 11.659229
+   }
+  },
+  {
+   "id": "anular-cuenta",
+   "capitulo": null,
+   "texto": "Para anular toda la cuenta, abre el menú de tres puntos, arriba a la derecha, y elige Anular cuenta. También pide un motivo.",
+   "desde": 202.301,
+   "dur": 9.647,
+   "srcDesde": 211.978,
+   "srcHasta": 221.625,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "anular-cuenta.wav",
+    "desde": 202.501,
+    "duracion": 8.297868
+   }
+  },
+  {
+   "id": "areas",
+   "capitulo": "Configuración",
+   "texto": "Para armar tu restaurante, en Áreas creas las zonas, como Terraza o Salón. En Mesas registras cada una, con su capacidad y su forma.",
+   "desde": 211.948,
+   "dur": 9.643,
+   "srcDesde": 252.538,
+   "srcHasta": 262.181,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "areas.wav",
+    "desde": 212.148,
+    "duracion": 9.080136
+   }
+  },
+  {
+   "id": "rutas",
+   "capitulo": null,
+   "texto": "La comanda sale por rutas de impresión: ahí eliges en qué impresora sale cada categoría. Por ejemplo, las bebidas frías salen en la barra.",
+   "desde": 221.591,
+   "dur": 9.273,
+   "srcDesde": 262.181,
+   "srcHasta": 271.454,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "rutas.wav",
+    "desde": 221.791,
+    "duracion": 8.666304
+   }
+  },
+  {
+   "id": "cargos",
+   "capitulo": null,
+   "texto": "Para la propina o el servicio, entra a Cargos, y define su porcentaje. Y en Descuentos, los que pueden aplicar tus meseros.",
+   "desde": 230.864,
+   "dur": 9.032,
+   "srcDesde": 271.454,
+   "srcHasta": 280.486,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cargos.wav",
+    "desde": 231.064,
+    "duracion": 8.428299
+   }
+  },
+  {
+   "id": "cierre",
+   "capitulo": "Cierre y reportes",
+   "texto": "Al terminar el turno, entra a Cierres de caja. Ahí haces el arqueo, y esa parte está explicada en la guía de Punto de venta.",
+   "desde": 239.896,
+   "dur": 8.543,
+   "srcDesde": 280.486,
+   "srcHasta": 289.029,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "cierre.wav",
+    "desde": 240.096,
+    "duracion": 7.938231
+   }
+  },
+  {
+   "id": "reportes",
+   "capitulo": null,
+   "texto": "Para ver cómo te va, entra a Estadísticas. Ahí están las ventas, el ticket promedio y las ventas por hora. En Reportes, encuentras las cuentas cobradas y los platillos vendidos.",
+   "desde": 248.439,
+   "dur": 12.221,
+   "srcDesde": 289.029,
+   "srcHasta": 301.25,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "reportes.wav",
+    "desde": 248.639,
+    "duracion": 11.616689
+   }
+  },
+  {
+   "id": "fin",
+   "capitulo": null,
+   "texto": "Con esto ya puedes atender una mesa de principio a fin.",
+   "desde": 260.66,
+   "dur": 4.065,
+   "srcDesde": 301.25,
+   "srcHasta": 305.315,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "fin.wav",
+    "desde": 260.86,
+    "duracion": 3.496916
+   }
+  }
+ ],
+ "clics": [
+  6.328,
+  8.176,
+  17.206,
+  33.56,
+  37.145,
+  42.914,
+  46.709,
+  50.851,
+  52.847,
+  55.863,
+  61.451,
+  67.028,
+  69.202,
+  73.711,
+  85.489,
+  98.956,
+  101.542,
+  110.001,
+  118.984,
+  122.396,
+  126.043,
+  132.212,
+  133.668,
+  138.57,
+  149.626,
+  155.769,
+  160.323,
+  167.226,
+  173.017,
+  174.371,
+  176.47,
+  178.399,
+  186.559,
+  188.385,
+  190.962,
+  194.157,
+  195.651,
+  199.686,
+  204.398,
+  207.308,
+  209.549,
+  211.804,
+  213.763,
+  217.267,
+  222.739,
+  233.064,
+  236.22,
+  241.679,
+  250.121,
+  255.791,
+  262.285
+ ],
+ "teclas": [
+  {
+   "t": 95.124,
+   "label": "Ctrl + B"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 5,
+   "label": "Dónde está"
+  },
+  {
+   "t": 18,
+   "label": "El mapa de mesas"
+  },
+  {
+   "t": 31,
+   "label": "Abrir una mesa"
+  },
+  {
+   "t": 38,
+   "label": "Tomar la orden"
+  },
+  {
+   "t": 71,
+   "label": "Enviar a cocina"
+  },
+  {
+   "t": 84,
+   "label": "Cuentas abiertas"
+  },
+  {
+   "t": 97,
+   "label": "Agregar más platillos"
+  },
+  {
+   "t": 108,
+   "label": "Cobrar"
+  },
+  {
+   "t": 171,
+   "label": "Para llevar y mostrador"
+  },
+  {
+   "t": 184,
+   "label": "Anular"
+  },
+  {
+   "t": 211,
+   "label": "Configuración"
+  },
+  {
+   "t": 239,
+   "label": "Cierre y reportes"
+  }
+ ]
+}

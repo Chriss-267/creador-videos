@@ -1,0 +1,296 @@
+{
+ "fps": 30,
+ "total": 95.299,
+ "frames": 2859,
+ "intro": {
+  "dur": 9.6,
+  "voz": {
+   "archivo": "intro.mp3",
+   "desde": 0.5,
+   "duracion": 8.424
+  }
+ },
+ "outro": {
+  "desde": 88.799,
+  "dur": 6.5,
+  "voz": {
+   "archivo": "outro.mp3",
+   "desde": 89.299,
+   "duracion": 3.36
+  }
+ },
+ "segmentos": [
+  {
+   "id": "clientes",
+   "capitulo": "Todos tus clientes",
+   "texto": "Aquí están todos los clientes que atiendes. Eliges con cuál vas a trabajar, y listo.",
+   "desde": 9.6,
+   "dur": 5.576,
+   "srcDesde": 0.408,
+   "srcHasta": 14.905,
+   "vel": 2.6,
+   "zoom": 1.1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "clientes.mp3",
+    "desde": 9.8,
+    "duracion": 3.624
+   }
+  },
+  {
+   "id": "ventas",
+   "capitulo": "Carga sus ventas",
+   "texto": "¿Tu cliente factura con otro sistema? Pídele los JSON de sus ventas y súbelos todos de una vez. Greener los revisa uno por uno.",
+   "desde": 15.176,
+   "dur": 9.262,
+   "srcDesde": 14.905,
+   "srcHasta": 24.49,
+   "vel": 1.035,
+   "zoom": 1.25,
+   "zoomPrevio": 1.1,
+   "foco": {
+    "y": 330
+   },
+   "voz": {
+    "archivo": "ventas.mp3",
+    "desde": 15.376,
+    "duracion": 8.712
+   }
+  },
+  {
+   "id": "validacion",
+   "capitulo": null,
+   "texto": "Si un archivo no es de esta empresa, o no trae el sello de Hacienda, te avisa y no lo carga. Así nunca declaras una venta ajena.",
+   "desde": 24.438,
+   "dur": 9.262,
+   "srcDesde": 24.49,
+   "srcHasta": 34.455,
+   "vel": 1.076,
+   "zoom": 1.3,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 420
+   },
+   "voz": {
+    "archivo": "validacion.mp3",
+    "desde": 24.638,
+    "duracion": 8.712
+   }
+  },
+  {
+   "id": "compras",
+   "capitulo": "Y sus compras",
+   "texto": "Con las compras es igual: subes los documentos de sus proveedores, y si alguno es nuevo, Greener lo registra solo.",
+   "desde": 33.7,
+   "dur": 7.66,
+   "srcDesde": 34.455,
+   "srcHasta": 54.372,
+   "vel": 2.6,
+   "zoom": 1.25,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "y": 380
+   },
+   "voz": {
+    "archivo": "compras.mp3",
+    "desde": 33.9,
+    "duracion": 6.84
+   }
+  },
+  {
+   "id": "libros",
+   "capitulo": "Libros de IVA",
+   "texto": "Y los libros de IVA ya están listos: compras, consumidor final y contribuyentes. En Excel, o en PDF para imprimir.",
+   "desde": 41.36,
+   "dur": 8.326,
+   "srcDesde": 54.372,
+   "srcHasta": 69.314,
+   "vel": 1.795,
+   "zoom": 1.2,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 360
+   },
+   "voz": {
+    "archivo": "libros.mp3",
+    "desde": 41.56,
+    "duracion": 7.776
+   }
+  },
+  {
+   "id": "pdf",
+   "capitulo": null,
+   "texto": "Con el nombre, el NIT y el NRC de tu cliente, y cada documento en su lugar.",
+   "desde": 49.686,
+   "dur": 6.19,
+   "srcDesde": 71.613,
+   "srcHasta": 77.858,
+   "vel": 1.009,
+   "zoom": 1.15,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "pdf.mp3",
+    "desde": 49.886,
+    "duracion": 5.64
+   }
+  },
+  {
+   "id": "anexos",
+   "capitulo": "Anexos del F-07",
+   "texto": "Los anexos del F-07 también: los descargas en Excel o en CSV, todos de una vez.",
+   "desde": 55.876,
+   "dur": 6.574,
+   "srcDesde": 79.982,
+   "srcHasta": 87.272,
+   "vel": 1.109,
+   "zoom": 1.2,
+   "zoomPrevio": 1.15,
+   "foco": {
+    "y": 380
+   },
+   "voz": {
+    "archivo": "anexos.mp3",
+    "desde": 56.076,
+    "duracion": 6.024
+   }
+  },
+  {
+   "id": "otro",
+   "capitulo": "El siguiente cliente",
+   "texto": "¿Sigues con otro cliente? Cambias de empresa y continúas, cada una con sus propios libros.",
+   "desde": 62.45,
+   "dur": 7.463,
+   "srcDesde": 87.272,
+   "srcHasta": 106.675,
+   "vel": 2.6,
+   "zoom": 1.15,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "otro.mp3",
+    "desde": 62.65,
+    "duracion": 6.168
+   }
+  },
+  {
+   "id": "facturar",
+   "capitulo": "¿También le facturas?",
+   "texto": "Y si a algún cliente también le llevas la facturación, la haces desde aquí mismo. A ese cliente le facturas desde Greener, y a los demás solo les importas sus ventas y compras.",
+   "desde": 69.913,
+   "dur": 13.896,
+   "srcDesde": 106.675,
+   "srcHasta": 156.7,
+   "vel": 3.6,
+   "zoom": 1.2,
+   "zoomPrevio": 1.15,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "facturar.mp3",
+    "desde": 70.113,
+    "duracion": 9.768
+   }
+  },
+  {
+   "id": "emitida",
+   "capitulo": null,
+   "texto": "Todos tus clientes, sus libros y sus anexos, en un solo lugar.",
+   "desde": 83.809,
+   "dur": 4.99,
+   "srcDesde": 163.294,
+   "srcHasta": 168.337,
+   "vel": 1.011,
+   "zoom": 1.2,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "emitida.mp3",
+    "desde": 84.009,
+    "duracion": 4.44
+   }
+  }
+ ],
+ "clics": [
+  10.378,
+  11.044,
+  14.305,
+  16.214,
+  17.836,
+  19.832,
+  22.489,
+  31.037,
+  34.381,
+  35.02,
+  35.711,
+  36.427,
+  38.026,
+  38.683,
+  39.601,
+  42.5,
+  43.483,
+  44.486,
+  48.775,
+  62.798,
+  63.464,
+  65.597,
+  67.116,
+  67.742,
+  68.431,
+  70.341,
+  70.784,
+  71.761,
+  72.97,
+  73.45,
+  74.003,
+  75.256,
+  76.967,
+  77.518,
+  78.107,
+  78.618,
+  79.162,
+  79.751,
+  80.394,
+  80.881,
+  82.819,
+  83.531
+ ],
+ "teclas": [
+  {
+   "t": 81.03,
+   "label": "Ctrl + S"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 9,
+   "label": "Todos tus clientes"
+  },
+  {
+   "t": 15,
+   "label": "Carga sus ventas"
+  },
+  {
+   "t": 33,
+   "label": "Y sus compras"
+  },
+  {
+   "t": 41,
+   "label": "Libros de IVA"
+  },
+  {
+   "t": 55,
+   "label": "Anexos del F-07"
+  },
+  {
+   "t": 62,
+   "label": "El siguiente cliente"
+  },
+  {
+   "t": 69,
+   "label": "¿También le facturas?"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "desde": 1.4,
+  "hasta": 3.235,
+  "texto": "Guía rápida de Greener:"
+ },
+ {
+  "desde": 3.235,
+  "hasta": 4.192,
+  "texto": "restaurante."
+ },
+ {
+  "desde": 5.2,
+  "hasta": 10.123,
+  "texto": "Para entrar, abre el menú de arriba, y en la lista elige Restaurante."
+ },
+ {
+  "desde": 10.123,
+  "hasta": 11.835,
+  "texto": "Ahí están sus pantallas:"
+ },
+ {
+  "desde": 11.835,
+  "hasta": 14.689,
+  "texto": "el mapa de mesas, las cuentas, el cobro,"
+ },
+ {
+  "desde": 14.689,
+  "hasta": 16.972,
+  "texto": "la configuración y los reportes."
+ },
+ {
+  "desde": 16.972,
+  "hasta": 18.399,
+  "texto": "Empieza por el mapa."
+ },
+ {
+  "desde": 19.01,
+  "hasta": 21.523,
+  "texto": "Este es el mapa de tu restaurante."
+ },
+ {
+  "desde": 21.523,
+  "hasta": 23.223,
+  "texto": "Arriba cambias de área:"
+ },
+ {
+  "desde": 23.223,
+  "hasta": 24.406,
+  "texto": "Terraza o Salón."
+ },
+ {
+  "desde": 24.406,
+  "hasta": 26.253,
+  "texto": "Cada mesa tiene su color:"
+ },
+ {
+  "desde": 26.253,
+  "hasta": 28.766,
+  "texto": "verde es libre, y rojo es ocupada."
+ },
+ {
+  "desde": 28.766,
+  "hasta": 31.501,
+  "texto": "Abajo ves cuántas hay de cada estado."
+ },
+ {
+  "desde": 32.06,
+  "hasta": 34.986,
+  "texto": "Para atender una mesa libre, tócala."
+ },
+ {
+  "desde": 34.986,
+  "hasta": 36.368,
+  "texto": "Se abre su panel."
+ },
+ {
+  "desde": 36.368,
+  "hasta": 38.644,
+  "texto": "Presiona Abrir cuenta nueva."
+ },
+ {
+  "desde": 38.707,
+  "hasta": 42.188,
+  "texto": "Aquí está el catálogo, con la foto de cada platillo."
+ },
+ {
+  "desde": 42.188,
+  "hasta": 45.268,
+  "texto": "Escribe en el buscador el nombre del platillo,"
+ },
+ {
+  "desde": 45.268,
+  "hasta": 48.079,
+  "texto": "o elige una categoría arriba, como Carnes."
+ },
+ {
+  "desde": 48.631,
+  "hasta": 51.317,
+  "texto": "Para agregar un platillo, tócalo:"
+ },
+ {
+  "desde": 51.317,
+  "hasta": 52.375,
+  "texto": "un churrasco."
+ },
+ {
+  "desde": 52.375,
+  "hasta": 54.979,
+  "texto": "Si lo tocas otra vez, suma otro."
+ },
+ {
+  "desde": 54.979,
+  "hasta": 56.606,
+  "texto": "Ahora, una limonada."
+ },
+ {
+  "desde": 56.606,
+  "hasta": 59.455,
+  "texto": "A la derecha va quedando la cuenta."
+ },
+ {
+  "desde": 60.008,
+  "hasta": 63.124,
+  "texto": "Para ajustar un platillo, tócalo en la cuenta:"
+ },
+ {
+  "desde": 63.124,
+  "hasta": 67.797,
+  "texto": "cambias su cantidad, o dejas una indicación para cocina, por ejemplo,"
+ },
+ {
+  "desde": 67.797,
+  "hasta": 68.61,
+  "texto": "sin cebolla."
+ },
+ {
+  "desde": 68.61,
+  "hasta": 71.048,
+  "texto": "Esa nota sale impresa en la comanda."
+ },
+ {
+  "desde": 71.664,
+  "hasta": 75.141,
+  "texto": "Cuando el pedido está listo, presiona Enviar a cocina."
+ },
+ {
+  "desde": 75.141,
+  "hasta": 78.941,
+  "texto": "La comanda sale en la impresora de la cocina o de la barra,"
+ },
+ {
+  "desde": 78.941,
+  "hasta": 80.808,
+  "texto": "según tus rutas de impresión."
+ },
+ {
+  "desde": 80.808,
+  "hasta": 83.964,
+  "texto": "Después vuelves al mapa, y la mesa queda en rojo."
+ },
+ {
+  "desde": 84.572,
+  "hasta": 88.451,
+  "texto": "Para ver todas las cuentas abiertas, presiona Cuentas."
+ },
+ {
+  "desde": 88.451,
+  "hasta": 92.76,
+  "texto": "Aparece cada una con su mesa, su mesero, la hora y el total."
+ },
+ {
+  "desde": 92.76,
+  "hasta": 96.71,
+  "texto": "Filtra por mesa o por mostrador, o busca con Control B."
+ },
+ {
+  "desde": 97.328,
+  "hasta": 101.045,
+  "texto": "Si el cliente pide algo más, abre su cuenta desde aquí."
+ },
+ {
+  "desde": 101.045,
+  "hasta": 102.329,
+  "texto": "Agrega una cerveza."
+ },
+ {
+  "desde": 102.329,
+  "hasta": 105.775,
+  "texto": "Lo que ya salió a cocina queda marcado con su hora,"
+ },
+ {
+  "desde": 105.775,
+  "hasta": 108.14,
+  "texto": "y lo nuevo aparece como Sin enviar."
+ },
+ {
+  "desde": 108.754,
+  "hasta": 111.044,
+  "texto": "Para cobrar, presiona Cobrar."
+ },
+ {
+  "desde": 111.044,
+  "hasta": 114.676,
+  "texto": "Si hay platillos sin enviar, Greener te avisa."
+ },
+ {
+  "desde": 114.676,
+  "hasta": 117.755,
+  "texto": "Si ya se entregaron, elige Solo cobrar."
+ },
+ {
+  "desde": 117.755,
+  "hasta": 120.044,
+  "texto": "Si no, elige Enviar y cobrar."
+ },
+ {
+  "desde": 120.153,
+  "hasta": 122.214,
+  "texto": "Esta es la pantalla de cobro."
+ },
+ {
+  "desde": 122.214,
+  "hasta": 125.696,
+  "texto": "Si desmarcas un platillo, cobras solo lo marcado:"
+ },
+ {
+  "desde": 125.696,
+  "hasta": 127.26,
+  "texto": "así divides la cuenta."
+ },
+ {
+  "desde": 127.877,
+  "hasta": 129.582,
+  "texto": "Abajo están los cargos."
+ },
+ {
+  "desde": 129.582,
+  "hasta": 132.917,
+  "texto": "La propina del diez por ciento viene marcada:"
+ },
+ {
+  "desde": 132.917,
+  "hasta": 136.326,
+  "texto": "tócala para quitarla, y otra vez para ponerla."
+ },
+ {
+  "desde": 136.326,
+  "hasta": 138.031,
+  "texto": "Debajo, los descuentos:"
+ },
+ {
+  "desde": 138.031,
+  "hasta": 139.884,
+  "texto": "elige uno, como Empleado."
+ },
+ {
+  "desde": 140.488,
+  "hasta": 142.605,
+  "texto": "En Documento eliges qué emitir:"
+ },
+ {
+  "desde": 142.605,
+  "hasta": 145.678,
+  "texto": "Factura, Crédito fiscal, o un ticket interno,"
+ },
+ {
+  "desde": 145.678,
+  "hasta": 147.796,
+  "texto": "que no es documento tributario."
+ },
+ {
+  "desde": 148.361,
+  "hasta": 152.021,
+  "texto": "Para pagar, presiona Cobrar y elige la forma de pago:"
+ },
+ {
+  "desde": 152.021,
+  "hasta": 154.369,
+  "texto": "efectivo, tarjeta o transferencia."
+ },
+ {
+  "desde": 154.369,
+  "hasta": 158.995,
+  "texto": "En efectivo, toca el monto que te dan, y Greener calcula el cambio."
+ },
+ {
+  "desde": 159.603,
+  "hasta": 160.902,
+  "texto": "Confirma el cobro."
+ },
+ {
+  "desde": 160.902,
+  "hasta": 163.428,
+  "texto": "Greener registra la venta, y listo:"
+ },
+ {
+  "desde": 163.428,
+  "hasta": 167.325,
+  "texto": "ves el cambio para el cliente, y puedes ver el ticket."
+ },
+ {
+  "desde": 167.325,
+  "hasta": 170.645,
+  "texto": "Al cerrar, vuelves al mapa, con la mesa libre."
+ },
+ {
+  "desde": 171.258,
+  "hasta": 174.248,
+  "texto": "Para vender sin mesa, presiona Para llevar,"
+ },
+ {
+  "desde": 174.248,
+  "hasta": 178.42,
+  "texto": "escribe el nombre del cliente, si quieres, y abre la cuenta."
+ },
+ {
+  "desde": 178.42,
+  "hasta": 179.602,
+  "texto": "Toca un platillo:"
+ },
+ {
+  "desde": 179.602,
+  "hasta": 181.341,
+  "texto": "sale marcado para llevar."
+ },
+ {
+  "desde": 181.341,
+  "hasta": 184.609,
+  "texto": "Para cobrar al momento, usa Venta de mostrador."
+ },
+ {
+  "desde": 185.171,
+  "hasta": 188.074,
+  "texto": "Para anular un platillo que ya salió a cocina,"
+ },
+ {
+  "desde": 188.074,
+  "hasta": 189.716,
+  "texto": "abre la cuenta de su mesa."
+ },
+ {
+  "desde": 190.286,
+  "hasta": 191.952,
+  "texto": "Ahora toca el platillo."
+ },
+ {
+  "desde": 191.952,
+  "hasta": 194.848,
+  "texto": "Se abre su detalle, y ahí eliges Quitar."
+ },
+ {
+  "desde": 194.848,
+  "hasta": 198.759,
+  "texto": "Pide un motivo, y solo lo hace quien tiene el permiso."
+ },
+ {
+  "desde": 198.759,
+  "hasta": 201.945,
+  "texto": "Queda anotado en la bitácora, con tu nombre."
+ },
+ {
+  "desde": 202.501,
+  "hasta": 206.31,
+  "texto": "Para anular toda la cuenta, abre el menú de tres puntos,"
+ },
+ {
+  "desde": 206.31,
+  "hasta": 209.235,
+  "texto": "arriba a la derecha, y elige Anular cuenta."
+ },
+ {
+  "desde": 209.235,
+  "hasta": 210.799,
+  "texto": "También pide un motivo."
+ },
+ {
+  "desde": 212.148,
+  "hasta": 215.78,
+  "texto": "Para armar tu restaurante, en Áreas creas las zonas,"
+ },
+ {
+  "desde": 215.78,
+  "hasta": 217.247,
+  "texto": "como Terraza o Salón."
+ },
+ {
+  "desde": 217.247,
+  "hasta": 221.228,
+  "texto": "En Mesas registras cada una, con su capacidad y su forma."
+ },
+ {
+  "desde": 221.791,
+  "hasta": 224.276,
+  "texto": "La comanda sale por rutas de impresión:"
+ },
+ {
+  "desde": 224.276,
+  "hasta": 227.335,
+  "texto": "ahí eliges en qué impresora sale cada categoría."
+ },
+ {
+  "desde": 227.335,
+  "hasta": 230.457,
+  "texto": "Por ejemplo, las bebidas frías salen en la barra."
+ },
+ {
+  "desde": 231.064,
+  "hasta": 235.9,
+  "texto": "Para la propina o el servicio, entra a Cargos, y define su porcentaje."
+ },
+ {
+  "desde": 235.9,
+  "hasta": 239.492,
+  "texto": "Y en Descuentos, los que pueden aplicar tus meseros."
+ },
+ {
+  "desde": 240.096,
+  "hasta": 243.089,
+  "texto": "Al terminar el turno, entra a Cierres de caja."
+ },
+ {
+  "desde": 243.089,
+  "hasta": 247.644,
+  "texto": "Ahí haces el arqueo, y esa parte está explicada en la guía de Punto de"
+ },
+ {
+  "desde": 247.644,
+  "hasta": 248.034,
+  "texto": "venta."
+ },
+ {
+  "desde": 248.639,
+  "hasta": 251.427,
+  "texto": "Para ver cómo te va, entra a Estadísticas."
+ },
+ {
+  "desde": 251.427,
+  "hasta": 255.609,
+  "texto": "Ahí están las ventas, el ticket promedio y las ventas por hora."
+ },
+ {
+  "desde": 255.609,
+  "hasta": 260.256,
+  "texto": "En Reportes, encuentras las cuentas cobradas y los platillos vendidos."
+ },
+ {
+  "desde": 260.86,
+  "hasta": 264.357,
+  "texto": "Con esto ya puedes atender una mesa de principio a fin."
+ }
+]

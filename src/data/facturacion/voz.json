@@ -1,0 +1,66 @@
+{
+ "motor": "windows",
+ "voz": "windows-es",
+ "intro": {
+  "archivo": "intro.wav",
+  "duracion": 2.850476
+ },
+ "partes": {
+  "menu": {
+   "archivo": "menu.wav",
+   "duracion": 10.297234
+  },
+  "listado": {
+   "archivo": "listado.wav",
+   "duracion": 14.393651
+  },
+  "nuevo": {
+   "archivo": "nuevo.wav",
+   "duracion": 11.30381
+  },
+  "credito": {
+   "archivo": "credito.wav",
+   "duracion": 9.079819
+  },
+  "lineas": {
+   "archivo": "lineas.wav",
+   "duracion": 11.863628
+  },
+  "guardar": {
+   "archivo": "guardar.wav",
+   "duracion": 6.924853
+  },
+  "facturar": {
+   "archivo": "facturar.wav",
+   "duracion": 9.245941
+  },
+  "sello": {
+   "archivo": "sello.wav",
+   "duracion": 7.118549
+  },
+  "rechazos": {
+   "archivo": "rechazos.wav",
+   "duracion": 7.904762
+  },
+  "reintentar": {
+   "archivo": "reintentar.wav",
+   "duracion": 9.115329
+  },
+  "nc": {
+   "archivo": "nc.wav",
+   "duracion": 8.792562
+  },
+  "retorno": {
+   "archivo": "retorno.wav",
+   "duracion": 8.888707
+  },
+  "anular": {
+   "archivo": "anular.wav",
+   "duracion": 8.177551
+  },
+  "cierre": {
+   "archivo": "cierre.wav",
+   "duracion": 7.976553
+  }
+ }
+}

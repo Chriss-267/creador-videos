@@ -1,0 +1,51 @@
+{
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "grabacion": "campana-contador",
+ "velMax": 4,
+ "intro": {
+  "dur": 6.9,
+  "vozDesde": 0.4,
+  "texto": "¿Todavía llevas las declaraciones de tus clientes en Excel? Con Greener, todo en un solo lugar."
+ },
+ "outro": {
+  "dur": 5.5,
+  "vozDesde": 0.4,
+  "texto": "Escríbenos a nuestro WhatsApp y pide tu demostración."
+ },
+ "partes": [
+  {
+   "id": "clientes",
+   "capitulo": "Todos tus clientes",
+   "zoom": 1.1,
+   "texto": "Todos tus clientes, en un solo lugar."
+  },
+  {
+   "id": "ventas",
+   "capitulo": "Ventas y compras",
+   "zoom": 1.15,
+   "texto": "Subes los JSON de sus ventas y compras, y Greener los revisa por ti."
+  },
+  {
+   "id": "libros",
+   "capitulo": "Libros de IVA",
+   "zoom": 1.15,
+   "texto": "Los libros de IVA salen listos, en Excel o en PDF."
+  },
+  {
+   "id": "anexos",
+   "capitulo": "Anexos del F-07",
+   "zoom": 1.15,
+   "texto": "Y los anexos del F-07, de una vez."
+  },
+  {
+   "id": "facturar",
+   "capitulo": "¿También le facturas?",
+   "zoom": 1.15,
+   "foco": {
+    "x": 850
+   },
+   "velMax": 5,
+   "texto": "¿También le facturas a algún cliente? Hazlo desde aquí mismo."
+  }
+ ]
+}

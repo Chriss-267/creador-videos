@@ -1,0 +1,132 @@
+{
+ "voz": "es-SV-LorenaNeural",
+ "intro": {
+  "texto": "Guía rápida de Greener: productos y categorías."
+ },
+ "partes": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "zoom": 1,
+   "texto": "Para encontrarlos, abre el menú: los productos están en Ventas, en la opción Productos. Es la misma pantalla que encuentras en Restaurante, Compras e Inventario: lo que cambies aquí se ve en todos lados."
+  },
+  {
+   "id": "listado",
+   "capitulo": "El listado",
+   "zoom": 1,
+   "texto": "Al entrar ves tus productos en cuadrícula, con su foto y su precio. Con este botón cambias a la vista de tabla, que muestra el SKU, la categoría y el precio de cada uno."
+  },
+  {
+   "id": "buscar",
+   "capitulo": "Buscar y filtrar",
+   "zoom": 1.3,
+   "foco": {
+    "y": 150
+   },
+   "texto": "Con Control B llegas al buscador sin usar el mouse. Encuentra un producto por su nombre, su SKU o su código de barras."
+  },
+  {
+   "id": "filtros",
+   "zoom": 1.3,
+   "foco": {
+    "y": 250
+   },
+   "texto": "Para filtrar, usa el botón de filtros: ves solo los activos o los inactivos, solo productos o servicios, o una o varias categorías."
+  },
+  {
+   "id": "nuevo",
+   "capitulo": "Crear un producto",
+   "zoom": 1.25,
+   "foco": {
+    "y": 260
+   },
+   "texto": "Para crear uno, presiona Nuevo, o Alt N. Se abre el formulario. El nombre y el SKU son obligatorios. El SKU es tu código interno, y no se puede repetir."
+  },
+  {
+   "id": "barras",
+   "zoom": 1.25,
+   "foco": {
+    "y": 260
+   },
+   "texto": "El código de barras es opcional: si lo dejas vacío, Greener genera uno, que después puedes imprimir en etiquetas."
+  },
+  {
+   "id": "tipo",
+   "zoom": 1.25,
+   "foco": {
+    "y": 420
+   },
+   "texto": "Marca si el producto se vende, se compra o las dos cosas. En Tipo eliges Insumo, si es algo físico, o Servicio."
+  },
+  {
+   "id": "precio",
+   "zoom": 1.25,
+   "foco": {
+    "y": 520
+   },
+   "texto": "Ahora, escribe el precio de venta. Después, el costo. Y elige la categoría del producto."
+  },
+  {
+   "id": "guardar",
+   "zoom": 1.25,
+   "foco": {
+    "y": 520
+   },
+   "texto": "Ahora, en la pestaña Inventario, elige la unidad de medida, que es obligatoria. Para guardar, Control S."
+  },
+  {
+   "id": "ordenar",
+   "capitulo": "Ordenar",
+   "zoom": 1.3,
+   "texto": "En la vista de tabla, la flecha hacia arriba sube un producto dentro de su categoría. Con la de abajo, lo bajas. En ese mismo orden aparece en el punto de venta y en el restaurante. Para reordenar, quita la búsqueda y los filtros."
+  },
+  {
+   "id": "desactivar",
+   "capitulo": "Desactivar",
+   "zoom": 1.3,
+   "texto": "Si ya no lo vendes, desactívalo con este botón. No se borra: su historial se conserva."
+  },
+  {
+   "id": "activar",
+   "zoom": 1.3,
+   "texto": "Y cuando quieras, lo activas de nuevo con el mismo botón."
+  },
+  {
+   "id": "categorias",
+   "capitulo": "Categorías",
+   "zoom": 1,
+   "texto": "Las categorías agrupan tus productos. Para llegar, abre el menú: están en Ventas, en la opción Categorías."
+  },
+  {
+   "id": "nueva-categoria",
+   "zoom": 1.25,
+   "foco": {
+    "y": 300
+   },
+   "texto": "Para crear una, presiona Nueva categoría. Se abre el formulario: escribe su nombre y elige un color."
+  },
+  {
+   "id": "padre",
+   "zoom": 1.25,
+   "foco": {
+    "y": 300
+   },
+   "texto": "Si eliges una categoría padre, queda como subcategoría de esa. Para guardar, Control S."
+  },
+  {
+   "id": "orden-categorias",
+   "capitulo": "Ordenar categorías",
+   "zoom": 1.3,
+   "texto": "En esta lista, las flechas ordenan las categorías. En ese orden salen en el punto de venta y en el menú del restaurante."
+  },
+  {
+   "id": "cierre",
+   "zoom": 1.2,
+   "foco": {
+    "y": 120
+   },
+   "texto": "Si tienes dudas, toca el signo de pregunta, arriba en Productos o en Categorías: ahí está todo explicado, con este video."
+  }
+ ],
+ "velMax": 1
+}

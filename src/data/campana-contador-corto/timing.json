@@ -1,0 +1,174 @@
+{
+ "fps": 30,
+ "total": 38.575,
+ "frames": 1158,
+ "intro": {
+  "dur": 6.9,
+  "voz": {
+   "archivo": "intro.mp3",
+   "desde": 0.4,
+   "duracion": 6.024
+  }
+ },
+ "outro": {
+  "desde": 33.075,
+  "dur": 5.5,
+  "voz": {
+   "archivo": "outro.mp3",
+   "desde": 33.475,
+   "duracion": 3.096
+  }
+ },
+ "segmentos": [
+  {
+   "id": "clientes",
+   "capitulo": "Todos tus clientes",
+   "texto": "Todos tus clientes, en un solo lugar.",
+   "desde": 6.9,
+   "dur": 3.624,
+   "srcDesde": 0.408,
+   "srcHasta": 14.905,
+   "vel": 4,
+   "zoom": 1.1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "clientes.mp3",
+    "desde": 7.1,
+    "duracion": 2.04
+   }
+  },
+  {
+   "id": "ventas",
+   "capitulo": "Ventas y compras",
+   "texto": "Subes los JSON de sus ventas y compras, y Greener los revisa por ti.",
+   "desde": 10.524,
+   "dur": 4.99,
+   "srcDesde": 14.905,
+   "srcHasta": 24.49,
+   "vel": 1.921,
+   "zoom": 1.15,
+   "zoomPrevio": 1.1,
+   "foco": null,
+   "voz": {
+    "archivo": "ventas.mp3",
+    "desde": 10.724,
+    "duracion": 4.44
+   }
+  },
+  {
+   "id": "libros",
+   "capitulo": "Libros de IVA",
+   "texto": "Los libros de IVA salen listos, en Excel o en PDF.",
+   "desde": 15.514,
+   "dur": 4.174,
+   "srcDesde": 54.372,
+   "srcHasta": 69.314,
+   "vel": 3.58,
+   "zoom": 1.15,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "libros.mp3",
+    "desde": 15.714,
+    "duracion": 3.624
+   }
+  },
+  {
+   "id": "anexos",
+   "capitulo": "Anexos del F-07",
+   "texto": "Y los anexos del F-07, de una vez.",
+   "desde": 19.688,
+   "dur": 3.382,
+   "srcDesde": 79.982,
+   "srcHasta": 87.272,
+   "vel": 2.156,
+   "zoom": 1.15,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "anexos.mp3",
+    "desde": 19.888,
+    "duracion": 2.832
+   }
+  },
+  {
+   "id": "facturar",
+   "capitulo": "¿También le facturas?",
+   "texto": "¿También le facturas a algún cliente? Hazlo desde aquí mismo.",
+   "desde": 23.07,
+   "dur": 10.005,
+   "srcDesde": 106.675,
+   "srcHasta": 156.7,
+   "vel": 5,
+   "zoom": 1.15,
+   "zoomPrevio": 1.15,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "facturar.mp3",
+    "desde": 23.27,
+    "duracion": 3.768
+   }
+  }
+ ],
+ "clics": [
+  7.406,
+  7.839,
+  9.958,
+  11.083,
+  11.957,
+  13.033,
+  14.464,
+  16.086,
+  16.579,
+  17.081,
+  19.232,
+  23.378,
+  23.697,
+  24.401,
+  25.271,
+  25.617,
+  26.015,
+  26.917,
+  28.149,
+  28.545,
+  28.97,
+  29.338,
+  29.729,
+  30.153,
+  30.616,
+  30.967,
+  32.363,
+  32.875
+ ],
+ "teclas": [
+  {
+   "t": 31.074,
+   "label": "Ctrl + S"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 6,
+   "label": "Todos tus clientes"
+  },
+  {
+   "t": 10,
+   "label": "Ventas y compras"
+  },
+  {
+   "t": 15,
+   "label": "Libros de IVA"
+  },
+  {
+   "t": 19,
+   "label": "Anexos del F-07"
+  },
+  {
+   "t": 23,
+   "label": "¿También le facturas?"
+  }
+ ]
+}

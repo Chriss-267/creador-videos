@@ -1,0 +1,153 @@
+{
+ "fps": 30,
+ "total": 29.284,
+ "frames": 879,
+ "intro": {
+  "dur": 6.2,
+  "voz": {
+   "archivo": "intro.mp3",
+   "desde": 0.4,
+   "duracion": 5.232
+  }
+ },
+ "outro": {
+  "desde": 23.784,
+  "dur": 5.5,
+  "voz": {
+   "archivo": "outro.mp3",
+   "desde": 24.184,
+   "duracion": 3.24
+  }
+ },
+ "segmentos": [
+  {
+   "id": "cliente",
+   "capitulo": "Factura en segundos",
+   "texto": "Eliges al cliente, y Greener completa sus datos.",
+   "desde": 6.2,
+   "dur": 3.91,
+   "srcDesde": 3.06,
+   "srcHasta": 11.711,
+   "vel": 2.213,
+   "zoom": 1.15,
+   "zoomPrevio": 1,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "cliente.mp3",
+    "desde": 6.4,
+    "duracion": 3.36
+   }
+  },
+  {
+   "id": "productos",
+   "capitulo": null,
+   "texto": "Agregas los productos, y el total se calcula solo.",
+   "desde": 10.11,
+   "dur": 4.109,
+   "srcDesde": 11.711,
+   "srcHasta": 30.202,
+   "vel": 4.5,
+   "zoom": 1.15,
+   "zoomPrevio": 1.15,
+   "foco": {
+    "x": 900
+   },
+   "voz": {
+    "archivo": "productos.mp3",
+    "desde": 10.31,
+    "duracion": 3.36
+   }
+  },
+  {
+   "id": "emitir",
+   "capitulo": null,
+   "texto": "Facturas, y Hacienda la sella en segundos.",
+   "desde": 14.219,
+   "dur": 3.79,
+   "srcDesde": 33.75,
+   "srcHasta": 41.735,
+   "vel": 2.107,
+   "zoom": 1.15,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "emitir.mp3",
+    "desde": 14.419,
+    "duracion": 3.24
+   }
+  },
+  {
+   "id": "pos",
+   "capitulo": "Punto de venta",
+   "texto": "En el punto de venta, solo tocas y cobras.",
+   "desde": 18.009,
+   "dur": 3.382,
+   "srcDesde": 55.199,
+   "srcHasta": 66.596,
+   "vel": 3.37,
+   "zoom": 1.05,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "pos.mp3",
+    "desde": 18.209,
+    "duracion": 2.832
+   }
+  },
+  {
+   "id": "cobro",
+   "capitulo": null,
+   "texto": "El cambio se calcula solo.",
+   "desde": 21.391,
+   "dur": 2.393,
+   "srcDesde": 66.596,
+   "srcHasta": 76.167,
+   "vel": 4,
+   "zoom": 1.2,
+   "zoomPrevio": 1.05,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "cobro.mp3",
+    "desde": 21.591,
+    "duracion": 1.776
+   }
+  }
+ ],
+ "clics": [
+  6.763,
+  7.921,
+  10.554,
+  10.93,
+  11.417,
+  11.783,
+  12.176,
+  12.534,
+  13.054,
+  13.453,
+  15.44,
+  16.947,
+  18.58,
+  19.134,
+  19.687,
+  20.172,
+  21.023,
+  21.828,
+  22.821
+ ],
+ "teclas": [],
+ "capitulos": [
+  {
+   "t": 6,
+   "label": "Factura en segundos"
+  },
+  {
+   "t": 18,
+   "label": "Punto de venta"
+  }
+ ]
+}

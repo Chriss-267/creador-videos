@@ -1,0 +1,195 @@
+{
+ "fps": 30,
+ "total": 64.558,
+ "frames": 1937,
+ "intro": {
+  "dur": 10.6,
+  "voz": {
+   "archivo": "intro.mp3",
+   "desde": 0.5,
+   "duracion": 9.624
+  }
+ },
+ "outro": {
+  "desde": 58.058,
+  "dur": 6.5,
+  "voz": {
+   "archivo": "outro.mp3",
+   "desde": 58.558,
+   "duracion": 3.24
+  }
+ },
+ "segmentos": [
+  {
+   "id": "cliente",
+   "capitulo": "Factura en segundos",
+   "texto": "Desde la oficina, creas la factura en pocos pasos: eliges al cliente, y Greener completa sus datos y te propone el documento correcto.",
+   "desde": 10.6,
+   "dur": 8.59,
+   "srcDesde": 3.06,
+   "srcHasta": 11.711,
+   "vel": 1.007,
+   "zoom": 1.2,
+   "zoomPrevio": 1,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "cliente.mp3",
+    "desde": 10.8,
+    "duracion": 8.04
+   }
+  },
+  {
+   "id": "productos",
+   "capitulo": null,
+   "texto": "Agregas los productos, el precio sale de su lista, y el total con IVA se calcula solo.",
+   "desde": 19.19,
+   "dur": 6.19,
+   "srcDesde": 11.711,
+   "srcHasta": 30.202,
+   "vel": 2.987,
+   "zoom": 1.2,
+   "zoomPrevio": 1.2,
+   "foco": {
+    "x": 900
+   },
+   "voz": {
+    "archivo": "productos.mp3",
+    "desde": 19.39,
+    "duracion": 5.64
+   }
+  },
+  {
+   "id": "emitir",
+   "capitulo": null,
+   "texto": "Presionas Facturar, y listo: Greener la firma, la envía a Hacienda y se la manda a tu cliente por correo.",
+   "desde": 25.38,
+   "dur": 7.918,
+   "srcDesde": 33.75,
+   "srcHasta": 41.735,
+   "vel": 1.008,
+   "zoom": 1.2,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "emitir.mp3",
+    "desde": 25.58,
+    "duracion": 7.368
+   }
+  },
+  {
+   "id": "sellada",
+   "capitulo": null,
+   "texto": "En segundos tienes el sello de Hacienda, y el PDF listo para imprimir o compartir.",
+   "desde": 33.298,
+   "dur": 5.662,
+   "srcDesde": 44.681,
+   "srcHasta": 50.405,
+   "vel": 1.011,
+   "zoom": 1.25,
+   "zoomPrevio": 1.2,
+   "foco": {
+    "y": 600
+   },
+   "voz": {
+    "archivo": "sellada.mp3",
+    "desde": 33.498,
+    "duracion": 5.112
+   }
+  },
+  {
+   "id": "pos",
+   "capitulo": "Punto de venta",
+   "texto": "¿Vendes en mostrador? En el punto de venta solo tocas los productos, y cobras.",
+   "desde": 38.96,
+   "dur": 5.254,
+   "srcDesde": 55.199,
+   "srcHasta": 66.596,
+   "vel": 2.169,
+   "zoom": 1.1,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "pos.mp3",
+    "desde": 39.16,
+    "duracion": 4.704
+   }
+  },
+  {
+   "id": "cobro",
+   "capitulo": null,
+   "texto": "El cambio se calcula solo, y la factura se emite al instante.",
+   "desde": 44.214,
+   "dur": 4.726,
+   "srcDesde": 66.596,
+   "srcHasta": 76.167,
+   "vel": 2.025,
+   "zoom": 1.25,
+   "zoomPrevio": 1.1,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "voz": {
+    "archivo": "cobro.mp3",
+    "desde": 44.414,
+    "duracion": 4.176
+   }
+  },
+  {
+   "id": "control",
+   "capitulo": "Todo bajo control",
+   "texto": "Y desde la oficina ves todo lo que vendiste, con el estado de cada documento ante Hacienda. Todo tu negocio, en un solo lugar.",
+   "desde": 48.94,
+   "dur": 9.118,
+   "srcDesde": 78.784,
+   "srcHasta": 88.564,
+   "vel": 1.073,
+   "zoom": 1.15,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "control.mp3",
+    "desde": 49.14,
+    "duracion": 8.568
+   }
+  }
+ ],
+ "clics": [
+  11.838,
+  14.383,
+  19.859,
+  20.426,
+  21.159,
+  21.71,
+  22.303,
+  22.842,
+  23.625,
+  24.227,
+  27.933,
+  31.081,
+  39.847,
+  40.708,
+  41.567,
+  42.32,
+  43.643,
+  45.077,
+  47.039
+ ],
+ "teclas": [],
+ "capitulos": [
+  {
+   "t": 10,
+   "label": "Factura en segundos"
+  },
+  {
+   "t": 38,
+   "label": "Punto de venta"
+  },
+  {
+   "t": 48,
+   "label": "Todo bajo control"
+  }
+ ]
+}

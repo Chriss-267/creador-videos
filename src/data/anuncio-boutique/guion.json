@@ -1,0 +1,12 @@
+{
+ "voz": "es-MX-Dalia:DragonHDV3Neural",
+ "velocidad": "+8%",
+ "intro": { "texto": "Escribes blusa, y ves cuántas quedan de cada talla." },
+ "partes": [
+  { "id": "escanea", "texto": "¿Trae etiqueta? La escaneas, y ya está en la cuenta." },
+  { "id": "descuento", "texto": "¿Temporada de descuentos? Diez por ciento, con un toque." },
+  { "id": "pago", "texto": "¿Una parte en efectivo y el resto con tarjeta? Sin calculadora." },
+  { "id": "cobra", "texto": "Y la factura electrónica sale sellada por Hacienda." }
+ ],
+ "outro": { "texto": "Greener, para tu boutique. Escríbenos al siete cero uno uno, dos ocho tres cinco." }
+}

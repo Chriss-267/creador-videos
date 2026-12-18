@@ -1,0 +1,16 @@
+{
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "velocidad": "+4%",
+ "intro": { "texto": "¿Tu restaurante todavía toma pedidos en papelitos?" },
+ "partes": [
+  { "id": "dolor", "texto": "Pedidos que se pierden, mesas esperando, y una caja que al final no cuadra." },
+  { "id": "solucion", "texto": "Con Greener, todo tu restaurante corre desde una tablet." },
+  { "id": "mapa", "texto": "Mira tus mesas en vivo: libres, ocupadas, y quién las atiende." },
+  { "id": "orden", "texto": "Toma la orden en segundos, con extras e indicaciones para cocina." },
+  { "id": "cocina", "texto": "Un toque, y la comanda sale en cocina o en barra. Sin gritos, ni errores." },
+  { "id": "cobro", "texto": "Divide la cuenta, aplica cortesías con control, y cobra en una sola pantalla." },
+  { "id": "factura", "texto": "Factura electrónica lista para Hacienda, en cada venta." },
+  { "id": "extras", "texto": "Para llevar, cierre de caja y varias sucursales, desde cualquier equipo." }
+ ],
+ "outro": { "texto": "Greener. Tu restaurante, en orden. Escríbenos al siete cero uno uno, dos ocho tres cinco." }
+}

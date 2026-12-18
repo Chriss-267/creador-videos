@@ -1,0 +1,73 @@
+{
+  "voz": "es-SV-LorenaNeural",
+  "intro": {
+    "texto": "Guía rápida de Greener: Clientes."
+  },
+  "partes": [
+    {
+      "id": "menu",
+      "capitulo": "Dónde está",
+      "texto": "Los clientes se manejan desde el menú Directorio, en la opción Clientes. También los encuentras dentro de Ventas: es la misma pantalla."
+    },
+    {
+      "id": "listado",
+      "capitulo": "El listado",
+      "texto": "Al entrar ves tus clientes activos, con su código, nombre, NIT o documento, correo, condición de pago y el tipo de documento que se le sugiere al facturar."
+    },
+    {
+      "id": "buscador",
+      "capitulo": "Buscador",
+      "texto": "Para encontrar uno, escribe en el buscador: busca por nombre, código, NIT, número de documento o correo. Con Control más B llegas al buscador sin usar el mouse."
+    },
+    {
+      "id": "filtros",
+      "capitulo": "Filtros",
+      "texto": "Con el botón de filtros puedes ver solo activos o inactivos, personas naturales o jurídicas, y clientes de contado o de crédito. Cada filtro aparece como una etiqueta arriba de la tabla. Con Limpiar todo ves la lista completa, incluidos los inactivos, que aparecen en gris."
+    },
+    {
+      "id": "nuevo",
+      "capitulo": "Crear un cliente",
+      "texto": "Para crear un cliente, presiona Nuevo, o Alt más N. El formulario se divide en Identidad, Datos fiscales, Dirección, Contacto y Comercial."
+    },
+    {
+      "id": "factura",
+      "texto": "Si solo le vas a emitir Factura a consumidor final, basta con el nombre, de al menos tres letras. El código se genera solo: C L para clientes nacionales y C E para los del exterior."
+    },
+    {
+      "id": "ccf",
+      "capitulo": "Cliente con Crédito Fiscal",
+      "texto": "Si el cliente te pide Crédito Fiscal, elige Comprobante de Crédito Fiscal en Tipo de DTE sugerido. El recuadro azul te dice qué datos vas a necesitar."
+    },
+    {
+      "id": "faltan",
+      "texto": "Al guardar, Greener marca en rojo lo que falta: el número de documento, el NRC, la actividad económica y la dirección completa. Son los datos que Hacienda exige en un Crédito Fiscal; sin ellos, el documento sería rechazado."
+    },
+    {
+      "id": "llenar",
+      "texto": "El NIT lleva catorce dígitos y el DUI nueve; los puedes escribir con o sin guiones. La dirección va completa o vacía: departamento, municipio, distrito y complemento."
+    },
+    {
+      "id": "guardar",
+      "texto": "Guarda con el botón, o con Control más S. Si el NIT, el NRC, el documento o el código ya los tiene otro cliente, el sistema te avisa, para que no haya clientes duplicados."
+    },
+    {
+      "id": "extranjero",
+      "capitulo": "Cliente del exterior",
+      "texto": "Para un cliente del exterior, cambia el Tipo de Cliente a Extranjero. Se sugiere la Factura de Exportación, y en lugar de departamento y municipio se pide el país. Necesitas el documento, el país, la actividad económica y la dirección."
+    },
+    {
+      "id": "editar",
+      "capitulo": "Editar, sucursales y adjuntos",
+      "texto": "Para editar, abre el cliente y presiona Editar, o Control más E. En las pestañas Sucursales y Adjuntos guardas sus otras direcciones y sus documentos."
+    },
+    {
+      "id": "desactivar",
+      "capitulo": "Desactivar",
+      "texto": "Si ya no trabajas con un cliente, desactívalo desde la lista. No se borra: conserva su historial, y lo puedes volver a activar cuando quieras."
+    },
+    {
+      "id": "cierre",
+      "texto": "Si tienes dudas, entra a Documentación y busca Clientes. Ahí está todo explicado, junto con este video."
+    }
+  ]
+}

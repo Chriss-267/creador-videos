@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Flyers Odinox 10 × 21 cm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<!--
+  Flyers de Industrias Odinox en formato 10 × 21 cm (378 × 794 px CSS = 100 × 210 mm a 96 ppp), para imprimir.
+  Rehechos a partir de las piezas carta (img/odinox-frente.png y img/odinox-reverso.png, 2448 × 3168): los textos van
+  como texto real (nítidos al imprimir) y las fotos se recortan de esas imágenes con `.foto` (data-crop = "x y ancho
+  alto" en px de la imagen original; se ajusta como `cover`).
+  render-dl.mjs abre esta página con ?p=<id> y la exporta a PDF 100 × 210 mm y PNG a 300 ppp.
+-->
+<style>
+  :root { --navy: #1D2A4B; --naranja: #E8772E; --tinta: #1F2B4D; --gris: #5C6577; --linea: #E1E5EC; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Barlow', sans-serif; background: #888; color: var(--tinta); -webkit-font-smoothing: antialiased; }
+  body.solo { background: transparent; }
+  .pieza { position: relative; overflow: hidden; margin: 30px auto; width: 378px; height: 794px; background: #fff; }
+  body.solo .pieza { margin: 0; }
+
+  .logo { position: absolute; left: 22px; top: 16px; width: 120px; height: 35px; }
+  .web { position: absolute; right: 22px; top: 18px; text-align: right; line-height: 1.15; }
+  .web i { display: block; font-style: italic; font-weight: 600; font-size: 9.5px; color: #6B7488; }
+  .web b { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 11.5px; letter-spacing: .09em; color: var(--navy); }
+  .franja { position: absolute; left: 0; right: 0; top: 64px; height: 3px; background: linear-gradient(90deg, var(--navy) 0 26%, var(--naranja) 26% 100%); }
+
+  .hero { position: absolute; left: 0; right: 0; top: 67px; height: 330px; color: #fff; }
+  .hero .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(29,42,75,.45) 0%, rgba(29,42,75,.55) 35%, rgba(24,34,62,.92) 100%); }
+  .etiqueta { position: absolute; left: 22px; display: flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 9.5px; letter-spacing: .2em; color: #F2A061; text-transform: uppercase; }
+  .etiqueta::before { content: ''; width: 18px; height: 2px; background: var(--naranja); }
+  .titular { position: absolute; left: 21px; font-family: 'Bebas Neue', sans-serif; font-weight: 400; line-height: .88; letter-spacing: .005em; }
+  .titular span { display: block; }
+  .titular .nar { color: var(--naranja); }
+  .bajada { position: absolute; left: 22px; width: 320px; font-size: 12.5px; line-height: 1.38; font-weight: 500; color: rgba(255,255,255,.92); }
+  .vertical { position: absolute; right: 9px; top: 50%; transform: translateY(-50%) rotate(-90deg); transform-origin: center; white-space: nowrap;
+    font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 7px; letter-spacing: .4em; color: rgba(255,255,255,.55); width: 0; display: flex; justify-content: center; }
+
+  .seccion { position: absolute; left: 22px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .32em; color: #5E6B82; }
+  .items { position: absolute; left: 22px; right: 22px; }
+  .item { display: flex; gap: 10px; border-top: 1px solid var(--linea); padding: 8px 0 7px; }
+  .item:last-child { border-bottom: 1px solid var(--linea); }
+  .item .rombo { flex: none; width: 8px; height: 8px; background: var(--naranja); transform: rotate(45deg); margin-top: 5px; }
+  .item b { display: block; font-weight: 700; font-size: 13.5px; line-height: 1.15; color: var(--tinta); }
+  .item small { display: block; font-size: 10.5px; line-height: 1.3; color: var(--gris); margin-top: 1px; }
+
+  .fotos { position: absolute; left: 22px; right: 22px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; }
+  .fotos .foto { position: relative; height: 64px; }
+  .fotos .foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(18,26,48,.85)); }
+  .fotos .foto span { position: absolute; left: 6px; right: 4px; bottom: 5px; z-index: 1; font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+    font-size: 7.5px; letter-spacing: .12em; color: #fff; text-transform: uppercase; line-height: 1.1; }
+  .foto { background-repeat: no-repeat; }
+  .hero .foto { position: absolute; inset: 0; }
+
+  .pie { position: absolute; left: 0; right: 0; bottom: 0; height: 100px; background: var(--navy); color: #fff; }
+  .pie .accion { position: absolute; left: 22px; top: 24px; font-family: 'Bebas Neue', sans-serif; font-size: 31px; line-height: .9; letter-spacing: .01em; }
+  .pie .sub { position: absolute; left: 22px; top: 56px; width: 190px; line-height: 1.5; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 8.5px; letter-spacing: .22em; color: #9DA9C4; }
+  .pie .wa { position: absolute; right: 22px; top: 20px; text-align: right; }
+  .pie .wa small { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 7.5px; letter-spacing: .3em; color: #C7CFE0; }
+  .pie .wa b { display: block; font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 31px; line-height: .95; color: var(--naranja); letter-spacing: .01em; margin-top: 2px; }
+  .pie .mail { position: absolute; right: 22px; top: 62px; font-size: 10.5px; font-weight: 500; color: #fff; }
+</style>
+</head>
+<body>
+
+<!-- ═════════════ FRENTE · mantenimiento, ductería y refrigeración ═════════════ -->
+<section class="pieza" id="odinox-frente">
+  <div class="foto logo" data-src="img/odinox-frente.png" data-crop="140 84 386 116"></div>
+  <div class="web"><i>Metales y Más...</i><b>WWW.INDUSTRIASODINOX.COM</b></div>
+  <div class="franja"></div>
+
+  <div class="hero">
+    <div class="foto" data-src="img/odinox-frente.png" data-crop="1545 298 790 1191"></div>
+    <div class="velo"></div>
+    <div class="etiqueta" style="top:112px">Mantenimiento · Ductería · Refrigeración</div>
+    <h1 class="titular" style="top:132px;font-size:58px"><span>Extracción que</span><span class="nar">no se detiene</span></h1>
+    <p class="bajada" style="top:250px">Limpiamos, reparamos y fabricamos el sistema completo: campana, ducto, extractor y cuarto frío.</p>
+    <div class="vertical">INDUSTRIAS ODINOX</div>
+  </div>
+
+  <div class="seccion" style="top:410px">LO QUE ATENDEMOS</div>
+  <div class="items" style="top:426px">
+    <div class="item"><i class="rombo"></i><div><b>Limpieza de campanas</b><small>Limpieza profunda de la campana, filtros y ductos</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Extractores e inyectores</b><small>Instalación, limpieza de extractor y cambio de motores</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Ductería a la medida</b><small>Trazado, fabricación y montaje en sitio</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Cuartos fríos</b><small>Paneles, pisos, evaporadores y refrigeración</small></div></div>
+  </div>
+
+  <div class="fotos" style="top:618px">
+    <div class="foto" data-src="img/odinox-frente.png" data-crop="135 2218 710 300"><span>Cuartos fríos</span></div>
+    <div class="foto" data-src="img/odinox-frente.png" data-crop="868 2218 710 300"><span>Campanas y filtros</span></div>
+    <div class="foto" data-src="img/odinox-frente.png" data-crop="1604 2218 710 300"><span>Cocinas y equipos</span></div>
+  </div>
+
+  <div class="pie">
+    <div class="accion">Agenda tu servicio</div>
+    <div class="sub">ATENDEMOS EMERGENCIAS DE EXTRACCIÓN</div>
+    <div class="wa"><small>WHATSAPP</small><b>7589-5666</b></div>
+    <div class="mail">industriasodinox@gmail.com</div>
+  </div>
+</section>
+
+<!-- ═════════════ REVERSO · cocinas y muebles en acero inoxidable ═════════════ -->
+<section class="pieza" id="odinox-reverso">
+  <div class="foto logo" data-src="img/odinox-reverso.png" data-crop="140 84 386 116"></div>
+  <div class="web"><i>Metales y Más...</i><b>WWW.INDUSTRIASODINOX.COM</b></div>
+  <div class="franja"></div>
+
+  <div class="hero">
+    <div class="foto" data-src="img/odinox-reverso.png" data-crop="1600 298 729 1191"></div>
+    <div class="velo"></div>
+    <div class="etiqueta" style="top:74px">Fabricación en acero inoxidable</div>
+    <h1 class="titular" style="top:94px;font-size:56px"><span>Cocinas y</span><span>muebles</span><span class="nar">a la medida</span></h1>
+    <p class="bajada" style="top:256px">Diseñamos, fabricamos e instalamos en acero inoxidable.</p>
+    <div class="vertical">INDUSTRIAS ODINOX</div>
+  </div>
+
+  <div class="seccion" style="top:410px">LO QUE FABRICAMOS</div>
+  <div class="items" style="top:426px">
+    <div class="item"><i class="rombo"></i><div><b>Campanas de extracción</b><small>Tipo pared, isla y mixtas, con filtros tipo bafle</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Muebles de acero inoxidable</b><small>Clavijeros, estantes, mesas, trampas de grasa y fregaderos</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Cocinas completas</b><small>Islas de trabajo, barras y estaciones de bar</small></div></div>
+    <div class="item"><i class="rombo"></i><div><b>Acero inoxidable sanitario</b><small>Soldadura pulida y acabado fácil de limpiar</small></div></div>
+  </div>
+
+  <div class="fotos" style="top:618px">
+    <div class="foto" data-src="img/odinox-reverso.png" data-crop="135 2218 710 300"><span>Campanas industriales</span></div>
+    <div class="foto" data-src="img/odinox-reverso.png" data-crop="868 2218 710 300"><span>Mesas y muebles</span></div>
+    <div class="foto" data-src="img/odinox-reverso.png" data-crop="1604 2218 710 300"><span>Barras y estaciones</span></div>
+  </div>
+
+  <div class="pie">
+    <div class="accion">Cotiza tu proyecto</div>
+    <div class="sub">VISITA Y PRESUPUESTO SIN COSTO</div>
+    <div class="wa"><small>WHATSAPP</small><b>7589-5666</b></div>
+    <div class="mail">industriasodinox@gmail.com</div>
+  </div>
+</section>
+
+<script>
+  // Recorte tipo `cover` de una región (x y ancho alto, en px de la imagen original de 2448 × 3168).
+  const ANCHO = 2448, ALTO = 3168;
+  for (const el of document.querySelectorAll('.foto')) {
+    const [x, y, w, h] = el.dataset.crop.split(' ').map(Number);
+    const r = el.getBoundingClientRect();
+    const k = Math.max(r.width / w, r.height / h);
+    el.style.backgroundImage = `url(${el.dataset.src})`;
+    el.style.backgroundSize = `${ANCHO * k}px ${ALTO * k}px`;
+    el.style.backgroundPosition = `${-(x * k) - (w * k - r.width) / 2}px ${-(y * k) - (h * k - r.height) / 2}px`;
+  }
+  const p = new URLSearchParams(location.search).get('p');
+  if (p) {
+    document.body.classList.add('solo');
+    for (const s of document.querySelectorAll('.pieza')) if (s.id !== p) s.remove();
+  }
+</script>
+</body>
+</html>

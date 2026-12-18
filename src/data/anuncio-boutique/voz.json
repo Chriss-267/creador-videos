@@ -1,0 +1,30 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Dalia:DragonHDV3Neural",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 3
+ },
+ "partes": {
+  "escanea": {
+   "archivo": "escanea.mp3",
+   "duracion": 2.856
+  },
+  "descuento": {
+   "archivo": "descuento.mp3",
+   "duracion": 3.72
+  },
+  "pago": {
+   "archivo": "pago.mp3",
+   "duracion": 3.576
+  },
+  "cobra": {
+   "archivo": "cobra.mp3",
+   "duracion": 2.88
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 4.824
+ }
+}

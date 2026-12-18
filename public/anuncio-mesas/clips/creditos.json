@@ -1,0 +1,22 @@
+{
+  "licencia": "Pexels License (uso comercial libre, sin atribución obligatoria) — https://www.pexels.com/license/",
+  "nota": "Clips NUEVOS para el anuncio corto de mesas. No se reutiliza ninguno del anuncio de 65 s: la idea es la textura cruda del reel de referencia (papel, cocina real, cámara en mano).",
+  "clips": {
+    "3981540": {
+      "uso": "gancho 1 — mesera anotando el pedido en papel frente a la mesa",
+      "pagina": "https://www.pexels.com/video/a-waitress-writing-down-orders-3981540/"
+    },
+    "41342008": {
+      "uso": "gancho 2 — cocina real con vapor, cocineros y fila de clientes",
+      "pagina": "https://www.pexels.com/video/busy-restaurant-kitchen-and-diner-queue-41342008/"
+    },
+    "3768941": {
+      "uso": "reserva — cocineros trabajando en la cocina del restaurante",
+      "pagina": "https://www.pexels.com/video/a-group-of-chefs-busy-working-in-the-restaurant-kitchen-3768941/"
+    },
+    "3970140": {
+      "uso": "reserva — tomando órdenes en el local",
+      "pagina": "https://www.pexels.com/video/woman-taking-orders-3970140/"
+    }
+  }
+}

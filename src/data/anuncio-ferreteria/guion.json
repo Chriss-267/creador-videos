@@ -1,0 +1,11 @@
+{
+ "voz": "es-MX-Jorge:DragonHDV3Neural",
+ "velocidad": "+6%",
+ "intro": { "texto": "Escribes tubo, y te salen todos, con su precio." },
+ "partes": [
+  { "id": "escanea", "texto": "¿Trae código de barras? Lo escaneas, y ya está en la cuenta." },
+  { "id": "libra", "texto": "¿Clavo por libra? Tres y media, y el total sale solo." },
+  { "id": "cobra", "texto": "Cobras, y la factura electrónica sale sellada por Hacienda." }
+ ],
+ "outro": { "texto": "Greener, el sistema para tu ferretería. Escríbenos al siete cero uno uno, dos ocho tres cinco." }
+}

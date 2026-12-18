@@ -1,0 +1,22 @@
+{
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "grabacion": "campana-pymes",
+ "velMax": 4,
+ "intro": {
+  "dur": 6.2,
+  "vozDesde": 0.4,
+  "texto": "¿La facturación electrónica te quita tiempo? Con Greener, facturas en segundos."
+ },
+ "outro": {
+  "dur": 5.5,
+  "vozDesde": 0.4,
+  "texto": "Escríbenos a nuestro WhatsApp y pide tu demostración."
+ },
+ "partes": [
+  { "id": "cliente", "capitulo": "Factura en segundos", "zoom": 1.15, "foco": { "x": 850 }, "texto": "Eliges al cliente, y Greener completa sus datos." },
+  { "id": "productos", "zoom": 1.15, "foco": { "x": 900 }, "velMax": 4.5, "texto": "Agregas los productos, y el total se calcula solo." },
+  { "id": "emitir", "zoom": 1.15, "texto": "Facturas, y Hacienda la sella en segundos." },
+  { "id": "pos", "capitulo": "Punto de venta", "zoom": 1.05, "texto": "En el punto de venta, solo tocas y cobras." },
+  { "id": "cobro", "zoom": 1.2, "foco": { "x": 720, "y": 405 }, "texto": "El cambio se calcula solo." }
+ ]
+}

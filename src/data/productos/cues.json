@@ -1,0 +1,262 @@
+[
+ {
+  "desde": 1.4,
+  "hasta": 3.131,
+  "texto": "Guía rápida de Greener:"
+ },
+ {
+  "desde": 3.131,
+  "hasta": 4.862,
+  "texto": "productos y categorías."
+ },
+ {
+  "desde": 5.2,
+  "hasta": 7.211,
+  "texto": "Para encontrarlos, abre el menú:"
+ },
+ {
+  "desde": 7.211,
+  "hasta": 10.605,
+  "texto": "los productos están en Ventas, en la opción Productos."
+ },
+ {
+  "desde": 10.605,
+  "hasta": 13.811,
+  "texto": "Es la misma pantalla que encuentras en Restaurante,"
+ },
+ {
+  "desde": 13.811,
+  "hasta": 15.131,
+  "texto": "Compras e Inventario:"
+ },
+ {
+  "desde": 15.131,
+  "hasta": 17.708,
+  "texto": "lo que cambies aquí se ve en todos lados."
+ },
+ {
+  "desde": 18.315,
+  "hasta": 22.552,
+  "texto": "Al entrar ves tus productos en cuadrícula, con su foto y su precio."
+ },
+ {
+  "desde": 22.552,
+  "hasta": 26.537,
+  "texto": "Con este botón cambias a la vista de tabla, que muestra el SKU,"
+ },
+ {
+  "desde": 26.537,
+  "hasta": 28.877,
+  "texto": "la categoría y el precio de cada uno."
+ },
+ {
+  "desde": 29.495,
+  "hasta": 32.793,
+  "texto": "Con Control B llegas al buscador sin usar el mouse."
+ },
+ {
+  "desde": 32.793,
+  "hasta": 37.06,
+  "texto": "Encuentra un producto por su nombre, su SKU o su código de barras."
+ },
+ {
+  "desde": 39.578,
+  "hasta": 42.139,
+  "texto": "Para filtrar, usa el botón de filtros:"
+ },
+ {
+  "desde": 42.139,
+  "hasta": 46.521,
+  "texto": "ves solo los activos o los inactivos, solo productos o servicios,"
+ },
+ {
+  "desde": 46.521,
+  "hasta": 48.273,
+  "texto": "o una o varias categorías."
+ },
+ {
+  "desde": 49.174,
+  "hasta": 52.308,
+  "texto": "Para crear uno, presiona Nuevo, o Alt N."
+ },
+ {
+  "desde": 52.308,
+  "hasta": 54.032,
+  "texto": "Se abre el formulario."
+ },
+ {
+  "desde": 54.032,
+  "hasta": 56.852,
+  "texto": "El nombre y el SKU son obligatorios."
+ },
+ {
+  "desde": 56.852,
+  "hasta": 60.848,
+  "texto": "El SKU es tu código interno, y no se puede repetir."
+ },
+ {
+  "desde": 61.459,
+  "hasta": 63.496,
+  "texto": "El código de barras es opcional:"
+ },
+ {
+  "desde": 63.496,
+  "hasta": 65.914,
+  "texto": "si lo dejas vacío, Greener genera uno,"
+ },
+ {
+  "desde": 65.914,
+  "hasta": 68.523,
+  "texto": "que después puedes imprimir en etiquetas."
+ },
+ {
+  "desde": 69.137,
+  "hasta": 73.428,
+  "texto": "Marca si el producto se vende, se compra o las dos cosas."
+ },
+ {
+  "desde": 73.428,
+  "hasta": 77.418,
+  "texto": "En Tipo eliges Insumo, si es algo físico, o Servicio."
+ },
+ {
+  "desde": 78.028,
+  "hasta": 80.885,
+  "texto": "Ahora, escribe el precio de venta."
+ },
+ {
+  "desde": 80.885,
+  "hasta": 82.398,
+  "texto": "Después, el costo."
+ },
+ {
+  "desde": 82.398,
+  "hasta": 85.255,
+  "texto": "Y elige la categoría del producto."
+ },
+ {
+  "desde": 85.871,
+  "hasta": 90.325,
+  "texto": "Ahora, en la pestaña Inventario, elige la unidad de medida,"
+ },
+ {
+  "desde": 90.325,
+  "hasta": 91.76,
+  "texto": "que es obligatoria."
+ },
+ {
+  "desde": 91.76,
+  "hasta": 93.572,
+  "texto": "Para guardar, Control S."
+ },
+ {
+  "desde": 94.179,
+  "hasta": 98.619,
+  "texto": "En la vista de tabla, la flecha hacia arriba sube un producto dentro"
+ },
+ {
+  "desde": 98.619,
+  "hasta": 99.663,
+  "texto": "de su categoría."
+ },
+ {
+  "desde": 99.663,
+  "hasta": 101.361,
+  "texto": "Con la de abajo, lo bajas."
+ },
+ {
+  "desde": 101.361,
+  "hasta": 105.8,
+  "texto": "En ese mismo orden aparece en el punto de venta y en el restaurante."
+ },
+ {
+  "desde": 105.8,
+  "hasta": 108.934,
+  "texto": "Para reordenar, quita la búsqueda y los filtros."
+ },
+ {
+  "desde": 109.537,
+  "hasta": 113.102,
+  "texto": "Si ya no lo vendes, desactívalo con este botón."
+ },
+ {
+  "desde": 113.102,
+  "hasta": 114.012,
+  "texto": "No se borra:"
+ },
+ {
+  "desde": 114.012,
+  "hasta": 115.908,
+  "texto": "su historial se conserva."
+ },
+ {
+  "desde": 116.52,
+  "hasta": 120.251,
+  "texto": "Y cuando quieras, lo activas de nuevo con el mismo botón."
+ },
+ {
+  "desde": 120.854,
+  "hasta": 123.559,
+  "texto": "Las categorías agrupan tus productos."
+ },
+ {
+  "desde": 123.559,
+  "hasta": 125.459,
+  "texto": "Para llegar, abre el menú:"
+ },
+ {
+  "desde": 125.459,
+  "hasta": 128.456,
+  "texto": "están en Ventas, en la opción Categorías."
+ },
+ {
+  "desde": 129.059,
+  "hasta": 132.021,
+  "texto": "Para crear una, presiona Nueva categoría."
+ },
+ {
+  "desde": 132.021,
+  "hasta": 133.611,
+  "texto": "Se abre el formulario:"
+ },
+ {
+  "desde": 133.611,
+  "hasta": 136.14,
+  "texto": "escribe su nombre y elige un color."
+ },
+ {
+  "desde": 136.742,
+  "hasta": 141.527,
+  "texto": "Si eliges una categoría padre, queda como subcategoría de esa."
+ },
+ {
+  "desde": 141.527,
+  "hasta": 143.379,
+  "texto": "Para guardar, Control S."
+ },
+ {
+  "desde": 143.991,
+  "hasta": 147.198,
+  "texto": "En esta lista, las flechas ordenan las categorías."
+ },
+ {
+  "desde": 147.198,
+  "hasta": 151.624,
+  "texto": "En ese orden salen en el punto de venta y en el menú del restaurante."
+ },
+ {
+  "desde": 152.234,
+  "hasta": 155.108,
+  "texto": "Si tienes dudas, toca el signo de pregunta,"
+ },
+ {
+  "desde": 155.108,
+  "hasta": 157.514,
+  "texto": "arriba en Productos o en Categorías:"
+ },
+ {
+  "desde": 157.514,
+  "hasta": 160.188,
+  "texto": "ahí está todo explicado, con este video."
+ }
+]

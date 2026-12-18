@@ -1,0 +1,22 @@
+{
+ "motor": "windows",
+ "voz": "windows-es",
+ "intro": {
+  "archivo": "intro.wav",
+  "duracion": 3.052925
+ },
+ "partes": {
+  "ocupada": {
+   "archivo": "ocupada.wav",
+   "duracion": 4.805488
+  },
+  "libre": {
+   "archivo": "libre.wav",
+   "duracion": 3.583084
+  }
+ },
+ "outro": {
+  "archivo": "outro.wav",
+  "duracion": 6.379683
+ }
+}

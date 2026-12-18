@@ -1,0 +1,28 @@
+{
+  "name": "greener-docs-video",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio",
+    "tts": "node scripts/tts.mjs",
+    "grabar:clientes": "node scripts/grabar-clientes.mjs",
+    "grabar:facturacion": "node scripts/grabar-facturacion.mjs --modulo=facturacion",
+    "frames": "node scripts/frames-to-mp4.mjs",
+    "render:clientes": "remotion render Clientes out/greener-clientes.mp4",
+    "render:facturacion": "remotion render Facturacion out/greener-facturacion.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.530",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/media-utils": "4.0.530",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "msedge-tts": "2.1.0",
+    "playwright": "1.63.0",
+    "typescript": "5.9.2"
+  }
+}

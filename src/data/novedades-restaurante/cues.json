@@ -1,0 +1,287 @@
+[
+ {
+  "desde": 1.4,
+  "hasta": 3.954,
+  "texto": "Novedades del restaurante en Greener."
+ },
+ {
+  "desde": 5.2,
+  "hasta": 8.903,
+  "texto": "En la pantalla de cobro, si una línea tiene dos o más,"
+ },
+ {
+  "desde": 8.903,
+  "hasta": 12.538,
+  "texto": "junto al nombre aparece una pastilla con la cantidad."
+ },
+ {
+  "desde": 12.538,
+  "hasta": 13.018,
+  "texto": "Tócala:"
+ },
+ {
+  "desde": 13.018,
+  "hasta": 15.624,
+  "texto": "el menú pregunta cuántos cobras ahora."
+ },
+ {
+  "desde": 15.624,
+  "hasta": 16.79,
+  "texto": "Elige uno de dos."
+ },
+ {
+  "desde": 17.34,
+  "hasta": 20.119,
+  "texto": "La línea muestra cuánto cobras de su total,"
+ },
+ {
+  "desde": 20.119,
+  "hasta": 22.704,
+  "texto": "y el resto queda pendiente en la cuenta."
+ },
+ {
+  "desde": 22.704,
+  "hasta": 22.963,
+  "texto": "Ojo:"
+ },
+ {
+  "desde": 22.963,
+  "hasta": 25.742,
+  "texto": "una línea con descuento no se puede partir."
+ },
+ {
+  "desde": 26.292,
+  "hasta": 27.455,
+  "texto": "Presiona Cobrar."
+ },
+ {
+  "desde": 27.455,
+  "hasta": 29.708,
+  "texto": "El efectivo entra con el total."
+ },
+ {
+  "desde": 29.708,
+  "hasta": 33.632,
+  "texto": "Si paga con tarjeta, toca Tarjeta y elige la terminal:"
+ },
+ {
+  "desde": 33.632,
+  "hasta": 37.266,
+  "texto": "la tarjeta reemplaza al efectivo, sin borrar nada."
+ },
+ {
+  "desde": 37.816,
+  "hasta": 41.028,
+  "texto": "Para combinar, escribe cuánto va con tarjeta:"
+ },
+ {
+  "desde": 41.028,
+  "hasta": 41.955,
+  "texto": "diez dólares."
+ },
+ {
+  "desde": 41.955,
+  "hasta": 45.024,
+  "texto": "En el recuadro Falta aparece Completar con."
+ },
+ {
+  "desde": 45.024,
+  "hasta": 48.593,
+  "texto": "Toca Efectivo, y el resto entra con un solo toque."
+ },
+ {
+  "desde": 49.143,
+  "hasta": 49.544,
+  "texto": "Cobra."
+ },
+ {
+  "desde": 49.544,
+  "hasta": 54.161,
+  "texto": "La venta queda registrada, y con Seguir cobrando vuelves a la cuenta,"
+ },
+ {
+  "desde": 54.161,
+  "hasta": 55.968,
+  "texto": "con lo que quedó pendiente."
+ },
+ {
+  "desde": 56.517,
+  "hasta": 59.33,
+  "texto": "Lo mismo al mover platillos a otra cuenta."
+ },
+ {
+  "desde": 59.33,
+  "hasta": 63.616,
+  "texto": "En la orden, abre el menú de tres puntos, elige Mover platillos,"
+ },
+ {
+  "desde": 63.616,
+  "hasta": 65.759,
+  "texto": "marca la línea y presiona Mover."
+ },
+ {
+  "desde": 66.309,
+  "hasta": 69.169,
+  "texto": "Ahora eliges cuántos mueves de cada uno:"
+ },
+ {
+  "desde": 69.169,
+  "hasta": 70.027,
+  "texto": "uno de tres."
+ },
+ {
+  "desde": 70.027,
+  "hasta": 73.173,
+  "texto": "Toca la cuenta de destino, y presiona Mover."
+ },
+ {
+  "desde": 73.724,
+  "hasta": 76.281,
+  "texto": "Si la mesa quiere pagar entre varios,"
+ },
+ {
+  "desde": 76.281,
+  "hasta": 79.322,
+  "texto": "en el cobro presiona Dividir entre personas."
+ },
+ {
+  "desde": 79.322,
+  "hasta": 82.017,
+  "texto": "En Partes iguales eliges entre cuántos:"
+ },
+ {
+  "desde": 82.017,
+  "hasta": 82.363,
+  "texto": "tres."
+ },
+ {
+  "desde": 82.363,
+  "hasta": 84.505,
+  "texto": "Los centavos se reparten solos."
+ },
+ {
+  "desde": 85.055,
+  "hasta": 88.163,
+  "texto": "En Por montos, escribes lo que paga cada uno:"
+ },
+ {
+  "desde": 88.163,
+  "hasta": 91.477,
+  "texto": "si uno paga diez dólares, el otro paga el resto."
+ },
+ {
+  "desde": 91.477,
+  "hasta": 93.756,
+  "texto": "Aquí seguimos con partes iguales:"
+ },
+ {
+  "desde": 93.756,
+  "hasta": 94.93,
+  "texto": "presiona Dividir."
+ },
+ {
+  "desde": 95.48,
+  "hasta": 97.632,
+  "texto": "Se cobra una persona a la vez."
+ },
+ {
+  "desde": 97.632,
+  "hasta": 102.509,
+  "texto": "La persona uno paga en efectivo con veinte dólares, y ves su cambio."
+ },
+ {
+  "desde": 102.509,
+  "hasta": 104.446,
+  "texto": "Presiona Siguiente persona."
+ },
+ {
+  "desde": 104.996,
+  "hasta": 109.239,
+  "texto": "La persona dos paga con tarjeta de débito, y la tercera,"
+ },
+ {
+  "desde": 109.239,
+  "hasta": 110.754,
+  "texto": "con efectivo exacto."
+ },
+ {
+  "desde": 110.754,
+  "hasta": 112.724,
+  "texto": "Al final, presiona Cobrar."
+ },
+ {
+  "desde": 113.03,
+  "hasta": 115.727,
+  "texto": "Sale un solo documento por el total:"
+ },
+ {
+  "desde": 115.727,
+  "hasta": 118.948,
+  "texto": "un ticket, una factura o un crédito fiscal."
+ },
+ {
+  "desde": 118.948,
+  "hasta": 120.146,
+  "texto": "Toca Ver ticket."
+ },
+ {
+  "desde": 120.45,
+  "hasta": 122.633,
+  "texto": "La forma de pago sale por persona,"
+ },
+ {
+  "desde": 122.633,
+  "hasta": 125.779,
+  "texto": "con el efectivo recibido y el cambio de cada una."
+ },
+ {
+  "desde": 125.779,
+  "hasta": 129.888,
+  "texto": "Si cada quien quiere su propia factura, sepáralas por platillos,"
+ },
+ {
+  "desde": 129.888,
+  "hasta": 131.237,
+  "texto": "como viste al inicio."
+ },
+ {
+  "desde": 131.787,
+  "hasta": 135.81,
+  "texto": "Para abrir la gaveta sin cobrar, presiona Abrir gaveta,"
+ },
+ {
+  "desde": 135.81,
+  "hasta": 137.273,
+  "texto": "junto a Cerrar caja."
+ },
+ {
+  "desde": 137.273,
+  "hasta": 139.102,
+  "texto": "O usa el atajo Alt más G."
+ },
+ {
+  "desde": 139.652,
+  "hasta": 142.833,
+  "texto": "Necesita el permiso Abrir la gaveta manualmente,"
+ },
+ {
+  "desde": 142.833,
+  "hasta": 145.153,
+  "texto": "que el administrador asigna al rol."
+ },
+ {
+  "desde": 145.153,
+  "hasta": 147.208,
+  "texto": "También está en Gastos de caja."
+ },
+ {
+  "desde": 147.208,
+  "hasta": 150.986,
+  "texto": "Y al cobrar, la gaveta se abre sola solo si hay efectivo."
+ },
+ {
+  "desde": 152.135,
+  "hasta": 154.779,
+  "texto": "Estas mejoras ya están disponibles."
+ }
+]

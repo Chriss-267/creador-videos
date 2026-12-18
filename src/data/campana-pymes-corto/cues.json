@@ -1,0 +1,42 @@
+[
+ {
+  "desde": 0.4,
+  "hasta": 3.351,
+  "texto": "¿La facturación electrónica te quita tiempo?"
+ },
+ {
+  "desde": 3.351,
+  "hasta": 5.632,
+  "texto": "Con Greener, facturas en segundos."
+ },
+ {
+  "desde": 6.4,
+  "hasta": 9.76,
+  "texto": "Eliges al cliente, y Greener completa sus datos."
+ },
+ {
+  "desde": 10.31,
+  "hasta": 13.67,
+  "texto": "Agregas los productos, y el total se calcula solo."
+ },
+ {
+  "desde": 14.419,
+  "hasta": 17.659,
+  "texto": "Facturas, y Hacienda la sella en segundos."
+ },
+ {
+  "desde": 18.209,
+  "hasta": 21.041,
+  "texto": "En el punto de venta, solo tocas y cobras."
+ },
+ {
+  "desde": 21.591,
+  "hasta": 23.367,
+  "texto": "El cambio se calcula solo."
+ },
+ {
+  "desde": 24.184,
+  "hasta": 27.424,
+  "texto": "Escríbenos a nuestro WhatsApp y pide tu demostración."
+ }
+]

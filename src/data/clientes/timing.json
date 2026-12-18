@@ -1,0 +1,383 @@
+{
+ "fps": 30,
+ "total": 176.506,
+ "frames": 5296,
+ "intro": {
+  "dur": 5,
+  "voz": {
+   "archivo": "intro.wav",
+   "desde": 1.4,
+   "duracion": 2.716372
+  }
+ },
+ "outro": {
+  "desde": 171.506,
+  "dur": 5
+ },
+ "segmentos": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "texto": "Los clientes se manejan desde el menú Directorio, en la opción Clientes. También los encuentras dentro de Ventas: es la misma pantalla.",
+   "desde": 5,
+   "dur": 8.92,
+   "srcDesde": 0.417,
+   "srcHasta": 9.395,
+   "vel": 1.007,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "menu.wav",
+    "desde": 5.2,
+    "duracion": 8.369751
+   }
+  },
+  {
+   "id": "listado",
+   "capitulo": "El listado",
+   "texto": "Al entrar ves tus clientes activos, con su código, nombre, NIT o documento, correo, condición de pago y el tipo de documento que se le sugiere al facturar.",
+   "desde": 13.92,
+   "dur": 10.634,
+   "srcDesde": 9.395,
+   "srcHasta": 22.381,
+   "vel": 1.221,
+   "zoom": 1.12,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "listado.wav",
+    "desde": 14.12,
+    "duracion": 10.083673
+   }
+  },
+  {
+   "id": "buscador",
+   "capitulo": "Buscador",
+   "texto": "Para encontrar uno, escribe en el buscador: busca por nombre, código, NIT, número de documento o correo. Con Control más B llegas al buscador sin usar el mouse.",
+   "desde": 24.553,
+   "dur": 11.661,
+   "srcDesde": 22.381,
+   "srcHasta": 34.109,
+   "vel": 1.006,
+   "zoom": 1.25,
+   "zoomPrevio": 1.12,
+   "foco": {
+    "x": 900,
+    "y": 260
+   },
+   "voz": {
+    "archivo": "buscador.wav",
+    "desde": 24.753,
+    "duracion": 11.110658
+   }
+  },
+  {
+   "id": "filtros",
+   "capitulo": "Filtros",
+   "texto": "Con el botón de filtros puedes ver solo activos o inactivos, personas naturales o jurídicas, y clientes de contado o de crédito. Cada filtro aparece como una etiqueta arriba de la tabla. Con Limpiar todo ves la lista completa, incluidos los inactivos, que aparecen en gris.",
+   "desde": 36.214,
+   "dur": 17.279,
+   "srcDesde": 34.109,
+   "srcHasta": 51.452,
+   "vel": 1.004,
+   "zoom": 1.2,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "filtros.wav",
+    "desde": 36.414,
+    "duracion": 16.728798
+   }
+  },
+  {
+   "id": "nuevo",
+   "capitulo": "Crear un cliente",
+   "texto": "Para crear un cliente, presiona Nuevo, o Alt más N. El formulario se divide en Identidad, Datos fiscales, Dirección, Contacto y Comercial.",
+   "desde": 53.493,
+   "dur": 10.601,
+   "srcDesde": 51.452,
+   "srcHasta": 62.127,
+   "vel": 1.007,
+   "zoom": 1.05,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "nuevo.wav",
+    "desde": 53.693,
+    "duracion": 10.050612
+   }
+  },
+  {
+   "id": "factura",
+   "capitulo": null,
+   "texto": "Si solo le vas a emitir Factura a consumidor final, basta con el nombre, de al menos tres letras. El código se genera solo: C L para clientes nacionales y C E para los del exterior.",
+   "desde": 64.093,
+   "dur": 12.209,
+   "srcDesde": 62.127,
+   "srcHasta": 74.392,
+   "vel": 1.005,
+   "zoom": 1.25,
+   "zoomPrevio": 1.05,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "factura.wav",
+    "desde": 64.293,
+    "duracion": 11.65873
+   }
+  },
+  {
+   "id": "ccf",
+   "capitulo": "Cliente con Crédito Fiscal",
+   "texto": "Si el cliente te pide Crédito Fiscal, elige Comprobante de Crédito Fiscal en Tipo de DTE sugerido. El recuadro azul te dice qué datos vas a necesitar.",
+   "desde": 76.302,
+   "dur": 10.164,
+   "srcDesde": 74.392,
+   "srcHasta": 87.439,
+   "vel": 1.284,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "ccf.wav",
+    "desde": 76.502,
+    "duracion": 9.613923
+   }
+  },
+  {
+   "id": "faltan",
+   "capitulo": null,
+   "texto": "Al guardar, Greener marca en rojo lo que falta: el número de documento, el NRC, la actividad económica y la dirección completa. Son los datos que Hacienda exige en un Crédito Fiscal; sin ellos, el documento sería rechazado.",
+   "desde": 86.466,
+   "dur": 14.99,
+   "srcDesde": 87.439,
+   "srcHasta": 102.486,
+   "vel": 1.004,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "faltan.wav",
+    "desde": 86.666,
+    "duracion": 14.440317
+   }
+  },
+  {
+   "id": "llenar",
+   "capitulo": null,
+   "texto": "El NIT lleva catorce dígitos y el DUI nueve; los puedes escribir con o sin guiones. La dirección va completa o vacía: departamento, municipio, distrito y complemento.",
+   "desde": 101.456,
+   "dur": 13.82,
+   "srcDesde": 102.486,
+   "srcHasta": 132.889,
+   "vel": 2.2,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "llenar.wav",
+    "desde": 101.656,
+    "duracion": 11.564172
+   }
+  },
+  {
+   "id": "guardar",
+   "capitulo": null,
+   "texto": "Guarda con el botón, o con Control más S. Si el NIT, el NRC, el documento o el código ya los tiene otro cliente, el sistema te avisa, para que no haya clientes duplicados.",
+   "desde": 115.276,
+   "dur": 12.676,
+   "srcDesde": 132.889,
+   "srcHasta": 145.628,
+   "vel": 1.005,
+   "zoom": 1,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "guardar.wav",
+    "desde": 115.476,
+    "duracion": 12.126168
+   }
+  },
+  {
+   "id": "extranjero",
+   "capitulo": "Cliente del exterior",
+   "texto": "Para un cliente del exterior, cambia el Tipo de Cliente a Extranjero. Se sugiere la Factura de Exportación, y en lugar de departamento y municipio se pide el país. Necesitas el documento, el país, la actividad económica y la dirección.",
+   "desde": 127.952,
+   "dur": 15.688,
+   "srcDesde": 145.628,
+   "srcHasta": 161.376,
+   "vel": 1.004,
+   "zoom": 1.25,
+   "zoomPrevio": 1,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "extranjero.wav",
+    "desde": 128.152,
+    "duracion": 15.138458
+   }
+  },
+  {
+   "id": "editar",
+   "capitulo": "Editar, sucursales y adjuntos",
+   "texto": "Para editar, abre el cliente y presiona Editar, o Control más E. En las pestañas Sucursales y Adjuntos guardas sus otras direcciones y sus documentos.",
+   "desde": 143.641,
+   "dur": 10.079,
+   "srcDesde": 161.376,
+   "srcHasta": 172.849,
+   "vel": 1.138,
+   "zoom": 1.2,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "x": 850
+   },
+   "voz": {
+    "archivo": "editar.wav",
+    "desde": 143.841,
+    "duracion": 9.529161
+   }
+  },
+  {
+   "id": "desactivar",
+   "capitulo": "Desactivar",
+   "texto": "Si ya no trabajas con un cliente, desactívalo desde la lista. No se borra: conserva su historial, y lo puedes volver a activar cuando quieras.",
+   "desde": 153.72,
+   "dur": 9.739,
+   "srcDesde": 172.849,
+   "srcHasta": 182.645,
+   "vel": 1.006,
+   "zoom": 1.25,
+   "zoomPrevio": 1.2,
+   "foco": null,
+   "voz": {
+    "archivo": "desactivar.wav",
+    "desde": 153.92,
+    "duracion": 9.188526
+   }
+  },
+  {
+   "id": "cierre",
+   "capitulo": null,
+   "texto": "Si tienes dudas, entra a Documentación y busca Clientes. Ahí está todo explicado, junto con este video.",
+   "desde": 163.458,
+   "dur": 8.048,
+   "srcDesde": 182.645,
+   "srcHasta": 191.651,
+   "vel": 1.119,
+   "zoom": 1,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "cierre.wav",
+    "desde": 163.658,
+    "duracion": 7.498095
+   }
+  }
+ ],
+ "clics": [
+  7.22,
+  8.987,
+  10.778,
+  37.152,
+  39.176,
+  45.68,
+  65.319,
+  76.982,
+  78.064,
+  82.207,
+  83.293,
+  102.374,
+  103.933,
+  105.499,
+  106.769,
+  108.026,
+  109.27,
+  110.259,
+  111.276,
+  112.26,
+  113.521,
+  114.415,
+  130.448,
+  131.851,
+  145.662,
+  149.603,
+  151.611,
+  153.633,
+  159.795,
+  165.706,
+  169.013
+ ],
+ "teclas": [
+  {
+   "t": 25.16,
+   "label": "Ctrl + B"
+  },
+  {
+   "t": 53.8,
+   "label": "Alt + N"
+  },
+  {
+   "t": 86.467,
+   "label": "Ctrl + S"
+  },
+  {
+   "t": 115.689,
+   "label": "Ctrl + S"
+  },
+  {
+   "t": 127.953,
+   "label": "Alt + N"
+  },
+  {
+   "t": 147.327,
+   "label": "Ctrl + E"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 5,
+   "label": "Dónde está"
+  },
+  {
+   "t": 13,
+   "label": "El listado"
+  },
+  {
+   "t": 24,
+   "label": "Buscador"
+  },
+  {
+   "t": 36,
+   "label": "Filtros"
+  },
+  {
+   "t": 53,
+   "label": "Crear un cliente"
+  },
+  {
+   "t": 76,
+   "label": "Cliente con Crédito Fiscal"
+  },
+  {
+   "t": 127,
+   "label": "Cliente del exterior"
+  },
+  {
+   "t": 143,
+   "label": "Editar, sucursales y adjuntos"
+  },
+  {
+   "t": 153,
+   "label": "Desactivar"
+  }
+ ]
+}

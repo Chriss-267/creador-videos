@@ -1,0 +1,26 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Alejo:MAI-Voice-2.1",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 5.16
+ },
+ "partes": {
+  "cocina": {
+   "archivo": "cocina.mp3",
+   "duracion": 4.008
+  },
+  "separar": {
+   "archivo": "separar.mp3",
+   "duracion": 4.152
+  },
+  "cobra": {
+   "archivo": "cobra.mp3",
+   "duracion": 4.608
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 5.52
+ }
+}

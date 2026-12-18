@@ -1,0 +1,146 @@
+{
+ "voz": "es-SV-LorenaNeural",
+ "intro": {
+  "texto": "Guía rápida de Greener: restaurante."
+ },
+ "velMax": 1,
+ "partes": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "zoom": 1,
+   "texto": "Para entrar, abre el menú de arriba, y en la lista elige Restaurante. Ahí están sus pantallas: el mapa de mesas, las cuentas, el cobro, la configuración y los reportes. Empieza por el mapa."
+  },
+  {
+   "id": "mapa",
+   "capitulo": "El mapa de mesas",
+   "zoom": 1,
+   "texto": "Este es el mapa de tu restaurante. Arriba cambias de área: Terraza o Salón. Cada mesa tiene su color: verde es libre, y rojo es ocupada. Abajo ves cuántas hay de cada estado."
+  },
+  {
+   "id": "abrir",
+   "capitulo": "Abrir una mesa",
+   "zoom": 1,
+   "texto": "Para atender una mesa libre, tócala. Se abre su panel. Presiona Abrir cuenta nueva."
+  },
+  {
+   "id": "catalogo",
+   "capitulo": "Tomar la orden",
+   "zoom": 1,
+   "texto": "Aquí está el catálogo, con la foto de cada platillo. Escribe en el buscador el nombre del platillo, o elige una categoría arriba, como Carnes."
+  },
+  {
+   "id": "agregar",
+   "zoom": 1,
+   "texto": "Para agregar un platillo, tócalo: un churrasco. Si lo tocas otra vez, suma otro. Ahora, una limonada. A la derecha va quedando la cuenta."
+  },
+  {
+   "id": "indicacion",
+   "zoom": 1,
+   "texto": "Para ajustar un platillo, tócalo en la cuenta: cambias su cantidad, o dejas una indicación para cocina, por ejemplo, sin cebolla. Esa nota sale impresa en la comanda."
+  },
+  {
+   "id": "enviar",
+   "capitulo": "Enviar a cocina",
+   "zoom": 1,
+   "texto": "Cuando el pedido está listo, presiona Enviar a cocina. La comanda sale en la impresora de la cocina o de la barra, según tus rutas de impresión. Después vuelves al mapa, y la mesa queda en rojo."
+  },
+  {
+   "id": "cuentas",
+   "capitulo": "Cuentas abiertas",
+   "zoom": 1,
+   "texto": "Para ver todas las cuentas abiertas, presiona Cuentas. Aparece cada una con su mesa, su mesero, la hora y el total. Filtra por mesa o por mostrador, o busca con Control B."
+  },
+  {
+   "id": "agregar-mas",
+   "capitulo": "Agregar más platillos",
+   "zoom": 1,
+   "texto": "Si el cliente pide algo más, abre su cuenta desde aquí. Agrega una cerveza. Lo que ya salió a cocina queda marcado con su hora, y lo nuevo aparece como Sin enviar."
+  },
+  {
+   "id": "cobrar",
+   "capitulo": "Cobrar",
+   "zoom": 1,
+   "texto": "Para cobrar, presiona Cobrar. Si hay platillos sin enviar, Greener te avisa. Si ya se entregaron, elige Solo cobrar. Si no, elige Enviar y cobrar."
+  },
+  {
+   "id": "cobro-platillos",
+   "zoom": 1,
+   "texto": "Esta es la pantalla de cobro. Si desmarcas un platillo, cobras solo lo marcado: así divides la cuenta."
+  },
+  {
+   "id": "cobro-cargos",
+   "zoom": 1,
+   "texto": "Abajo están los cargos. La propina del diez por ciento viene marcada: tócala para quitarla, y otra vez para ponerla. Debajo, los descuentos: elige uno, como Empleado."
+  },
+  {
+   "id": "documento",
+   "zoom": 1,
+   "texto": "En Documento eliges qué emitir: Factura, Crédito fiscal, o un ticket interno, que no es documento tributario."
+  },
+  {
+   "id": "pago",
+   "zoom": 1,
+   "texto": "Para pagar, presiona Cobrar y elige la forma de pago: efectivo, tarjeta o transferencia. En efectivo, toca el monto que te dan, y Greener calcula el cambio."
+  },
+  {
+   "id": "listo",
+   "zoom": 1,
+   "texto": "Confirma el cobro. Greener registra la venta, y listo: ves el cambio para el cliente, y puedes ver el ticket. Al cerrar, vuelves al mapa, con la mesa libre."
+  },
+  {
+   "id": "llevar",
+   "capitulo": "Para llevar y mostrador",
+   "zoom": 1,
+   "texto": "Para vender sin mesa, presiona Para llevar, escribe el nombre del cliente, si quieres, y abre la cuenta. Toca un platillo: sale marcado para llevar. Para cobrar al momento, usa Venta de mostrador."
+  },
+  {
+   "id": "anular-abrir",
+   "capitulo": "Anular",
+   "zoom": 1,
+   "texto": "Para anular un platillo que ya salió a cocina, abre la cuenta de su mesa."
+  },
+  {
+   "id": "anular-platillo",
+   "zoom": 1,
+   "texto": "Ahora toca el platillo. Se abre su detalle, y ahí eliges Quitar. Pide un motivo, y solo lo hace quien tiene el permiso. Queda anotado en la bitácora, con tu nombre."
+  },
+  {
+   "id": "anular-cuenta",
+   "zoom": 1,
+   "texto": "Para anular toda la cuenta, abre el menú de tres puntos, arriba a la derecha, y elige Anular cuenta. También pide un motivo."
+  },
+  {
+   "id": "areas",
+   "capitulo": "Configuración",
+   "zoom": 1,
+   "texto": "Para armar tu restaurante, en Áreas creas las zonas, como Terraza o Salón. En Mesas registras cada una, con su capacidad y su forma."
+  },
+  {
+   "id": "rutas",
+   "zoom": 1,
+   "texto": "La comanda sale por rutas de impresión: ahí eliges en qué impresora sale cada categoría. Por ejemplo, las bebidas frías salen en la barra."
+  },
+  {
+   "id": "cargos",
+   "zoom": 1,
+   "texto": "Para la propina o el servicio, entra a Cargos, y define su porcentaje. Y en Descuentos, los que pueden aplicar tus meseros."
+  },
+  {
+   "id": "cierre",
+   "capitulo": "Cierre y reportes",
+   "zoom": 1,
+   "texto": "Al terminar el turno, entra a Cierres de caja. Ahí haces el arqueo, y esa parte está explicada en la guía de Punto de venta."
+  },
+  {
+   "id": "reportes",
+   "zoom": 1,
+   "texto": "Para ver cómo te va, entra a Estadísticas. Ahí están las ventas, el ticket promedio y las ventas por hora. En Reportes, encuentras las cuentas cobradas y los platillos vendidos."
+  },
+  {
+   "id": "fin",
+   "zoom": 1,
+   "texto": "Con esto ya puedes atender una mesa de principio a fin."
+  }
+ ]
+}

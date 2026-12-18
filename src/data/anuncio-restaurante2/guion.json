@@ -1,0 +1,24 @@
+{
+ "voz": "es-MX-Alejo:MAI-Voice-2.1",
+ "velocidad": "+20%",
+ "intro": {
+  "texto": "Tocas la mesa, y la orden entra con foto. Sin libreta."
+ },
+ "partes": [
+  {
+   "id": "cocina",
+   "texto": "¿Sin cebolla? Se lo anotas, y la comanda llega clarita a cocina."
+  },
+  {
+   "id": "separar",
+   "texto": "¿Cuenta separada? Quitas lo del otro, y la propina se calcula sola."
+  },
+  {
+   "id": "cobra",
+   "texto": "Cobras, y la factura electrónica sale sellada por Hacienda."
+  }
+ ],
+ "outro": {
+  "texto": "Greener, para tu restaurante. Escríbenos al siete cero, uno uno, dos ocho, tres cinco."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 5.232
+ },
+ "partes": {
+  "cliente": {
+   "archivo": "cliente.mp3",
+   "duracion": 3.36
+  },
+  "productos": {
+   "archivo": "productos.mp3",
+   "duracion": 3.36
+  },
+  "emitir": {
+   "archivo": "emitir.mp3",
+   "duracion": 3.24
+  },
+  "pos": {
+   "archivo": "pos.mp3",
+   "duracion": 2.832
+  },
+  "cobro": {
+   "archivo": "cobro.mp3",
+   "duracion": 1.776
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 3.24
+ }
+}

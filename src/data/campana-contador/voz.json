@@ -1,0 +1,54 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 8.424
+ },
+ "partes": {
+  "clientes": {
+   "archivo": "clientes.mp3",
+   "duracion": 3.624
+  },
+  "ventas": {
+   "archivo": "ventas.mp3",
+   "duracion": 8.712
+  },
+  "validacion": {
+   "archivo": "validacion.mp3",
+   "duracion": 8.712
+  },
+  "compras": {
+   "archivo": "compras.mp3",
+   "duracion": 6.84
+  },
+  "libros": {
+   "archivo": "libros.mp3",
+   "duracion": 7.776
+  },
+  "pdf": {
+   "archivo": "pdf.mp3",
+   "duracion": 5.64
+  },
+  "anexos": {
+   "archivo": "anexos.mp3",
+   "duracion": 6.024
+  },
+  "otro": {
+   "archivo": "otro.mp3",
+   "duracion": 6.168
+  },
+  "facturar": {
+   "archivo": "facturar.mp3",
+   "duracion": 9.768
+  },
+  "emitida": {
+   "archivo": "emitida.mp3",
+   "duracion": 4.44
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 3.36
+ }
+}

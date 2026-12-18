@@ -1,0 +1,10 @@
+{
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "velocidad": "+4%",
+ "intro": { "texto": "Tus mesas en vivo: libres y ocupadas." },
+ "partes": [
+  { "id": "ocupada", "texto": "Toca una mesa y mira quién la atiende, desde qué hora, y cómo va la cuenta." },
+  { "id": "libre", "texto": "Se desocupa, abres cuenta nueva, y sigues." }
+ ],
+ "outro": { "texto": "Greener, para tu restaurante. Escríbenos al siete cero uno uno, dos ocho tres cinco." }
+}

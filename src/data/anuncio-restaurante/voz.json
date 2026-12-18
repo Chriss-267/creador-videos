@@ -1,0 +1,46 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 3.096
+ },
+ "partes": {
+  "dolor": {
+   "archivo": "dolor.mp3",
+   "duracion": 4.752
+  },
+  "solucion": {
+   "archivo": "solucion.mp3",
+   "duracion": 3.096
+  },
+  "mapa": {
+   "archivo": "mapa.mp3",
+   "duracion": 4.248
+  },
+  "orden": {
+   "archivo": "orden.mp3",
+   "duracion": 3.864
+  },
+  "cocina": {
+   "archivo": "cocina.mp3",
+   "duracion": 5.4
+  },
+  "cobro": {
+   "archivo": "cobro.mp3",
+   "duracion": 5.4
+  },
+  "factura": {
+   "archivo": "factura.mp3",
+   "duracion": 3.336
+  },
+  "extras": {
+   "archivo": "extras.mp3",
+   "duracion": 4.752
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 6.288
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "motor": "azure",
+ "voz": "es-MX-Jorge:DragonHDV3Neural",
+ "intro": {
+  "archivo": "intro.mp3",
+  "duracion": 3.048
+ },
+ "partes": {
+  "escanea": {
+   "archivo": "escanea.mp3",
+   "duracion": 3.144
+  },
+  "libra": {
+   "archivo": "libra.mp3",
+   "duracion": 3.528
+  },
+  "cobra": {
+   "archivo": "cobra.mp3",
+   "duracion": 3.408
+  }
+ },
+ "outro": {
+  "archivo": "outro.mp3",
+  "duracion": 6.192
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "motor": "windows",
+ "voz": "windows-es",
+ "intro": {
+  "archivo": "intro.wav",
+  "duracion": 2.716372
+ },
+ "partes": {
+  "menu": {
+   "archivo": "menu.wav",
+   "duracion": 8.369751
+  },
+  "listado": {
+   "archivo": "listado.wav",
+   "duracion": 10.083673
+  },
+  "buscador": {
+   "archivo": "buscador.wav",
+   "duracion": 11.110658
+  },
+  "filtros": {
+   "archivo": "filtros.wav",
+   "duracion": 16.728798
+  },
+  "nuevo": {
+   "archivo": "nuevo.wav",
+   "duracion": 10.050612
+  },
+  "factura": {
+   "archivo": "factura.wav",
+   "duracion": 11.65873
+  },
+  "ccf": {
+   "archivo": "ccf.wav",
+   "duracion": 9.613923
+  },
+  "faltan": {
+   "archivo": "faltan.wav",
+   "duracion": 14.440317
+  },
+  "llenar": {
+   "archivo": "llenar.wav",
+   "duracion": 11.564172
+  },
+  "guardar": {
+   "archivo": "guardar.wav",
+   "duracion": 12.126168
+  },
+  "extranjero": {
+   "archivo": "extranjero.wav",
+   "duracion": 15.138458
+  },
+  "editar": {
+   "archivo": "editar.wav",
+   "duracion": 9.529161
+  },
+  "desactivar": {
+   "archivo": "desactivar.wav",
+   "duracion": 9.188526
+  },
+  "cierre": {
+   "archivo": "cierre.wav",
+   "duracion": 7.498095
+  }
+ }
+}

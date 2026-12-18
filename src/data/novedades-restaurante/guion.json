@@ -1,0 +1,96 @@
+{
+ "voz": "es-SV-LorenaNeural",
+ "intro": {
+  "texto": "Novedades del restaurante en Greener."
+ },
+ "outro": {
+  "texto": "Estas mejoras ya están disponibles.",
+  "vozDesde": 0.8
+ },
+ "velMax": 1.6,
+ "partes": [
+  {
+   "id": "parcial",
+   "capitulo": "Cobrar parte de una línea",
+   "zoom": 1.25,
+   "texto": "En la pantalla de cobro, si una línea tiene dos o más, junto al nombre aparece una pastilla con la cantidad. Tócala: el menú pregunta cuántos cobras ahora. Elige uno de dos."
+  },
+  {
+   "id": "parcial-pendiente",
+   "zoom": 1,
+   "texto": "La línea muestra cuánto cobras de su total, y el resto queda pendiente en la cuenta. Ojo: una línea con descuento no se puede partir."
+  },
+  {
+   "id": "tarjeta",
+   "capitulo": "Tarjeta sin borrar el efectivo",
+   "zoom": 1,
+   "texto": "Presiona Cobrar. El efectivo entra con el total. Si paga con tarjeta, toca Tarjeta y elige la terminal: la tarjeta reemplaza al efectivo, sin borrar nada."
+  },
+  {
+   "id": "combinar",
+   "zoom": 1.15,
+   "texto": "Para combinar, escribe cuánto va con tarjeta: diez dólares. En el recuadro Falta aparece Completar con. Toca Efectivo, y el resto entra con un solo toque."
+  },
+  {
+   "id": "cobrar-parcial",
+   "zoom": 1,
+   "texto": "Cobra. La venta queda registrada, y con Seguir cobrando vuelves a la cuenta, con lo que quedó pendiente."
+  },
+  {
+   "id": "mover",
+   "capitulo": "Mover parte de un platillo",
+   "zoom": 1,
+   "texto": "Lo mismo al mover platillos a otra cuenta. En la orden, abre el menú de tres puntos, elige Mover platillos, marca la línea y presiona Mover."
+  },
+  {
+   "id": "mover-cuantos",
+   "zoom": 1.15,
+   "texto": "Ahora eliges cuántos mueves de cada uno: uno de tres. Toca la cuenta de destino, y presiona Mover."
+  },
+  {
+   "id": "dividir",
+   "capitulo": "Dividir entre personas",
+   "zoom": 1,
+   "texto": "Si la mesa quiere pagar entre varios, en el cobro presiona Dividir entre personas. En Partes iguales eliges entre cuántos: tres. Los centavos se reparten solos."
+  },
+  {
+   "id": "montos",
+   "zoom": 1,
+   "texto": "En Por montos, escribes lo que paga cada uno: si uno paga diez dólares, el otro paga el resto. Aquí seguimos con partes iguales: presiona Dividir."
+  },
+  {
+   "id": "persona1",
+   "zoom": 1,
+   "texto": "Se cobra una persona a la vez. La persona uno paga en efectivo con veinte dólares, y ves su cambio. Presiona Siguiente persona."
+  },
+  {
+   "id": "persona2",
+   "zoom": 1,
+   "texto": "La persona dos paga con tarjeta de débito, y la tercera, con efectivo exacto. Al final, presiona Cobrar."
+  },
+  {
+   "id": "documento",
+   "zoom": 1,
+   "texto": "Sale un solo documento por el total: un ticket, una factura o un crédito fiscal. Toca Ver ticket."
+  },
+  {
+   "id": "ticket",
+   "zoom": 1.35,
+   "foco": {
+    "x": 720
+   },
+   "texto": "La forma de pago sale por persona, con el efectivo recibido y el cambio de cada una. Si cada quien quiere su propia factura, sepáralas por platillos, como viste al inicio."
+  },
+  {
+   "id": "gaveta",
+   "capitulo": "Abrir gaveta",
+   "zoom": 1,
+   "texto": "Para abrir la gaveta sin cobrar, presiona Abrir gaveta, junto a Cerrar caja. O usa el atajo Alt más G."
+  },
+  {
+   "id": "permiso",
+   "zoom": 1,
+   "texto": "Necesita el permiso Abrir la gaveta manualmente, que el administrador asigna al rol. También está en Gastos de caja. Y al cobrar, la gaveta se abre sola solo si hay efectivo."
+  }
+ ]
+}

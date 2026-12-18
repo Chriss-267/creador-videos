@@ -1,0 +1,66 @@
+{
+ "motor": "windows",
+ "voz": "windows-es",
+ "intro": {
+  "archivo": "intro.wav",
+  "duracion": 3.650113
+ },
+ "partes": {
+  "menu": {
+   "archivo": "menu.wav",
+   "duracion": 7.233379
+  },
+  "equipo": {
+   "archivo": "equipo.wav",
+   "duracion": 11.304036
+  },
+  "abrir": {
+   "archivo": "abrir.wav",
+   "duracion": 9.91102
+  },
+  "productos": {
+   "archivo": "productos.wav",
+   "duracion": 8.433152
+  },
+  "lineas": {
+   "archivo": "lineas.wav",
+   "duracion": 10.30449
+  },
+  "cliente": {
+   "archivo": "cliente.wav",
+   "duracion": 10.717188
+  },
+  "cobrar": {
+   "archivo": "cobrar.wav",
+   "duracion": 15.769932
+  },
+  "cobrada": {
+   "archivo": "cobrada.wav",
+   "duracion": 8.779864
+  },
+  "gasto": {
+   "archivo": "gasto.wav",
+   "duracion": 15.01805
+  },
+  "resumen": {
+   "archivo": "resumen.wav",
+   "duracion": 6.341451
+  },
+  "contar": {
+   "archivo": "contar.wav",
+   "duracion": 12.231882
+  },
+  "resultado": {
+   "archivo": "resultado.wav",
+   "duracion": 12.831882
+  },
+  "gerencia": {
+   "archivo": "gerencia.wav",
+   "duracion": 6.97424
+  },
+  "cierre": {
+   "archivo": "cierre.wav",
+   "duracion": 5.945578
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "voz": "es-MX-Dalia:DragonHDLatestNeural",
+ "velMax": 2.6,
+ "intro": {
+  "dur": 10.6,
+  "vozDesde": 0.5,
+  "texto": "¿La facturación electrónica te quita tiempo? ¿Formularios largos, rechazos de Hacienda, filas en la caja? Con Greener, facturas en segundos."
+ },
+ "outro": {
+  "dur": 6.5,
+  "vozDesde": 0.5,
+  "texto": "Escríbenos a nuestro WhatsApp y pide tu demostración."
+ },
+ "partes": [
+  {
+   "id": "cliente",
+   "capitulo": "Factura en segundos",
+   "zoom": 1.2,
+   "foco": {
+    "x": 850
+   },
+   "texto": "Desde la oficina, creas la factura en pocos pasos: eliges al cliente, y Greener completa sus datos y te propone el documento correcto."
+  },
+  {
+   "id": "productos",
+   "zoom": 1.2,
+   "foco": {
+    "x": 900
+   },
+   "velMax": 3.2,
+   "texto": "Agregas los productos, el precio sale de su lista, y el total con IVA se calcula solo."
+  },
+  {
+   "id": "emitir",
+   "zoom": 1.2,
+   "texto": "Presionas Facturar, y listo: Greener la firma, la envía a Hacienda y se la manda a tu cliente por correo."
+  },
+  {
+   "id": "sellada",
+   "zoom": 1.25,
+   "foco": {
+    "y": 600
+   },
+   "texto": "En segundos tienes el sello de Hacienda, y el PDF listo para imprimir o compartir."
+  },
+  {
+   "id": "pos",
+   "capitulo": "Punto de venta",
+   "zoom": 1.1,
+   "texto": "¿Vendes en mostrador? En el punto de venta solo tocas los productos, y cobras."
+  },
+  {
+   "id": "cobro",
+   "zoom": 1.25,
+   "foco": {
+    "x": 720,
+    "y": 405
+   },
+   "texto": "El cambio se calcula solo, y la factura se emite al instante."
+  },
+  {
+   "id": "control",
+   "capitulo": "Todo bajo control",
+   "zoom": 1.15,
+   "texto": "Y desde la oficina ves todo lo que vendiste, con el estado de cada documento ante Hacienda. Todo tu negocio, en un solo lugar."
+  }
+ ]
+}

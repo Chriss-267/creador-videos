@@ -1,0 +1,425 @@
+{
+ "fps": 30,
+ "total": 166.501,
+ "frames": 4996,
+ "intro": {
+  "dur": 5,
+  "voz": {
+   "archivo": "intro.wav",
+   "desde": 1.4,
+   "duracion": 3.461542
+  }
+ },
+ "outro": {
+  "desde": 161.501,
+  "dur": 5,
+  "voz": null
+ },
+ "segmentos": [
+  {
+   "id": "menu",
+   "capitulo": "Dónde está",
+   "texto": "Para encontrarlos, abre el menú: los productos están en Ventas, en la opción Productos. Es la misma pantalla que encuentras en Restaurante, Compras e Inventario: lo que cambies aquí se ve en todos lados.",
+   "desde": 5,
+   "dur": 13.115,
+   "srcDesde": 0.422,
+   "srcHasta": 13.537,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "menu.wav",
+    "desde": 5.2,
+    "duracion": 12.507982
+   }
+  },
+  {
+   "id": "listado",
+   "capitulo": "El listado",
+   "texto": "Al entrar ves tus productos en cuadrícula, con su foto y su precio. Con este botón cambias a la vista de tabla, que muestra el SKU, la categoría y el precio de cada uno.",
+   "desde": 18.115,
+   "dur": 11.18,
+   "srcDesde": 14.788,
+   "srcHasta": 25.968,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "listado.wav",
+    "desde": 18.315,
+    "duracion": 10.561723
+   }
+  },
+  {
+   "id": "buscar",
+   "capitulo": "Buscar y filtrar",
+   "texto": "Con Control B llegas al buscador sin usar el mouse. Encuentra un producto por su nombre, su SKU o su código de barras.",
+   "desde": 29.295,
+   "dur": 10.083,
+   "srcDesde": 25.968,
+   "srcHasta": 36.051,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1,
+   "foco": {
+    "y": 150
+   },
+   "voz": {
+    "archivo": "buscar.wav",
+    "desde": 29.495,
+    "duracion": 7.565215
+   }
+  },
+  {
+   "id": "filtros",
+   "capitulo": null,
+   "texto": "Para filtrar, usa el botón de filtros: ves solo los activos o los inactivos, solo productos o servicios, o una o varias categorías.",
+   "desde": 39.378,
+   "dur": 9.596,
+   "srcDesde": 36.051,
+   "srcHasta": 45.647,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "y": 250
+   },
+   "voz": {
+    "archivo": "filtros.wav",
+    "desde": 39.578,
+    "duracion": 8.695329
+   }
+  },
+  {
+   "id": "nuevo",
+   "capitulo": "Crear un producto",
+   "texto": "Para crear uno, presiona Nuevo, o Alt N. Se abre el formulario. El nombre y el SKU son obligatorios. El SKU es tu código interno, y no se puede repetir.",
+   "desde": 48.974,
+   "dur": 12.285,
+   "srcDesde": 45.647,
+   "srcHasta": 57.932,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "y": 260
+   },
+   "voz": {
+    "archivo": "nuevo.wav",
+    "desde": 49.174,
+    "duracion": 11.673696
+   }
+  },
+  {
+   "id": "barras",
+   "capitulo": null,
+   "texto": "El código de barras es opcional: si lo dejas vacío, Greener genera uno, que después puedes imprimir en etiquetas.",
+   "desde": 61.259,
+   "dur": 7.678,
+   "srcDesde": 57.932,
+   "srcHasta": 65.61,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 260
+   },
+   "voz": {
+    "archivo": "barras.wav",
+    "desde": 61.459,
+    "duracion": 7.064444
+   }
+  },
+  {
+   "id": "tipo",
+   "capitulo": null,
+   "texto": "Marca si el producto se vende, se compra o las dos cosas. En Tipo eliges Insumo, si es algo físico, o Servicio.",
+   "desde": 68.937,
+   "dur": 8.891,
+   "srcDesde": 65.61,
+   "srcHasta": 74.501,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 420
+   },
+   "voz": {
+    "archivo": "tipo.wav",
+    "desde": 69.137,
+    "duracion": 8.280816
+   }
+  },
+  {
+   "id": "precio",
+   "capitulo": null,
+   "texto": "Ahora, escribe el precio de venta. Después, el costo. Y elige la categoría del producto.",
+   "desde": 77.828,
+   "dur": 7.843,
+   "srcDesde": 74.501,
+   "srcHasta": 82.344,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 520
+   },
+   "voz": {
+    "archivo": "precio.wav",
+    "desde": 78.028,
+    "duracion": 7.227256
+   }
+  },
+  {
+   "id": "guardar",
+   "capitulo": null,
+   "texto": "Ahora, en la pestaña Inventario, elige la unidad de medida, que es obligatoria. Para guardar, Control S.",
+   "desde": 85.671,
+   "dur": 8.308,
+   "srcDesde": 82.344,
+   "srcHasta": 90.652,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 520
+   },
+   "voz": {
+    "archivo": "guardar.wav",
+    "desde": 85.871,
+    "duracion": 7.70068
+   }
+  },
+  {
+   "id": "ordenar",
+   "capitulo": "Ordenar",
+   "texto": "En la vista de tabla, la flecha hacia arriba sube un producto dentro de su categoría. Con la de abajo, lo bajas. En ese mismo orden aparece en el punto de venta y en el restaurante. Para reordenar, quita la búsqueda y los filtros.",
+   "desde": 93.979,
+   "dur": 15.358,
+   "srcDesde": 96.227,
+   "srcHasta": 111.585,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "ordenar.wav",
+    "desde": 94.179,
+    "duracion": 14.755329
+   }
+  },
+  {
+   "id": "desactivar",
+   "capitulo": "Desactivar",
+   "texto": "Si ya no lo vendes, desactívalo con este botón. No se borra: su historial se conserva.",
+   "desde": 109.337,
+   "dur": 6.983,
+   "srcDesde": 123.525,
+   "srcHasta": 130.508,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1.3,
+   "foco": null,
+   "voz": {
+    "archivo": "desactivar.wav",
+    "desde": 109.537,
+    "duracion": 6.370794
+   }
+  },
+  {
+   "id": "activar",
+   "capitulo": null,
+   "texto": "Y cuando quieras, lo activas de nuevo con el mismo botón.",
+   "desde": 116.32,
+   "dur": 4.334,
+   "srcDesde": 130.508,
+   "srcHasta": 134.842,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1.3,
+   "foco": null,
+   "voz": {
+    "archivo": "activar.wav",
+    "desde": 116.52,
+    "duracion": 3.73093
+   }
+  },
+  {
+   "id": "categorias",
+   "capitulo": "Categorías",
+   "texto": "Las categorías agrupan tus productos. Para llegar, abre el menú: están en Ventas, en la opción Categorías.",
+   "desde": 120.654,
+   "dur": 8.205,
+   "srcDesde": 134.842,
+   "srcHasta": 143.047,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1.3,
+   "foco": null,
+   "voz": {
+    "archivo": "categorias.wav",
+    "desde": 120.854,
+    "duracion": 7.602041
+   }
+  },
+  {
+   "id": "nueva-categoria",
+   "capitulo": null,
+   "texto": "Para crear una, presiona Nueva categoría. Se abre el formulario: escribe su nombre y elige un color.",
+   "desde": 128.859,
+   "dur": 7.683,
+   "srcDesde": 144.581,
+   "srcHasta": 152.264,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1,
+   "foco": {
+    "y": 300
+   },
+   "voz": {
+    "archivo": "nueva-categoria.wav",
+    "desde": 129.059,
+    "duracion": 7.080907
+   }
+  },
+  {
+   "id": "padre",
+   "capitulo": null,
+   "texto": "Si eliges una categoría padre, queda como subcategoría de esa. Para guardar, Control S.",
+   "desde": 136.542,
+   "dur": 7.249,
+   "srcDesde": 152.264,
+   "srcHasta": 159.513,
+   "vel": 1,
+   "zoom": 1.25,
+   "zoomPrevio": 1.25,
+   "foco": {
+    "y": 300
+   },
+   "voz": {
+    "archivo": "padre.wav",
+    "desde": 136.742,
+    "duracion": 6.636599
+   }
+  },
+  {
+   "id": "orden-categorias",
+   "capitulo": "Ordenar categorías",
+   "texto": "En esta lista, las flechas ordenan las categorías. En ese orden salen en el punto de venta y en el menú del restaurante.",
+   "desde": 143.791,
+   "dur": 8.243,
+   "srcDesde": 163.843,
+   "srcHasta": 172.086,
+   "vel": 1,
+   "zoom": 1.3,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "orden-categorias.wav",
+    "desde": 143.991,
+    "duracion": 7.633424
+   }
+  },
+  {
+   "id": "cierre",
+   "capitulo": null,
+   "texto": "Si tienes dudas, toca el signo de pregunta, arriba en Productos o en Categorías: ahí está todo explicado, con este video.",
+   "desde": 152.034,
+   "dur": 9.467,
+   "srcDesde": 172.086,
+   "srcHasta": 181.553,
+   "vel": 1,
+   "zoom": 1.2,
+   "zoomPrevio": 1.3,
+   "foco": {
+    "y": 120
+   },
+   "voz": {
+    "archivo": "cierre.wav",
+    "desde": 152.234,
+    "duracion": 7.953923
+   }
+  }
+ ],
+ "clics": [
+  6.702,
+  8.377,
+  9.99,
+  23.163,
+  41.572,
+  50.647,
+  54.555,
+  57.245,
+  63.834,
+  79.148,
+  81.593,
+  83.282,
+  85.223,
+  87.081,
+  88.571,
+  90.191,
+  96.337,
+  100.225,
+  111.824,
+  119.005,
+  124.714,
+  125.782,
+  127.09,
+  130.489,
+  134.033,
+  137.94,
+  139.892,
+  145.593,
+  147.935
+ ],
+ "teclas": [
+  {
+   "t": 29.297,
+   "label": "Ctrl + B"
+  },
+  {
+   "t": 91.705,
+   "label": "Ctrl + S"
+  },
+  {
+   "t": 141.507,
+   "label": "Ctrl + S"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 5,
+   "label": "Dónde está"
+  },
+  {
+   "t": 18,
+   "label": "El listado"
+  },
+  {
+   "t": 29,
+   "label": "Buscar y filtrar"
+  },
+  {
+   "t": 48,
+   "label": "Crear un producto"
+  },
+  {
+   "t": 93,
+   "label": "Ordenar"
+  },
+  {
+   "t": 109,
+   "label": "Desactivar"
+  },
+  {
+   "t": 120,
+   "label": "Categorías"
+  },
+  {
+   "t": 143,
+   "label": "Ordenar categorías"
+  }
+ ]
+}

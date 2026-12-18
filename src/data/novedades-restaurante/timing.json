@@ -1,0 +1,358 @@
+{
+ "fps": 30,
+ "total": 156.335,
+ "frames": 4691,
+ "intro": {
+  "dur": 5,
+  "voz": {
+   "archivo": "intro.wav",
+   "desde": 1.4,
+   "duracion": 2.554104
+  }
+ },
+ "outro": {
+  "desde": 151.335,
+  "dur": 5,
+  "voz": {
+   "archivo": "outro.wav",
+   "desde": 152.135,
+   "duracion": 2.644036
+  }
+ },
+ "segmentos": [
+  {
+   "id": "parcial",
+   "capitulo": "Cobrar parte de una línea",
+   "texto": "En la pantalla de cobro, si una línea tiene dos o más, junto al nombre aparece una pastilla con la cantidad. Tócala: el menú pregunta cuántos cobras ahora. Elige uno de dos.",
+   "desde": 5,
+   "dur": 12.14,
+   "srcDesde": 0.421,
+   "srcHasta": 12.627,
+   "vel": 1.005,
+   "zoom": 1.25,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "parcial.wav",
+    "desde": 5.2,
+    "duracion": 11.590068
+   }
+  },
+  {
+   "id": "parcial-pendiente",
+   "capitulo": null,
+   "texto": "La línea muestra cuánto cobras de su total, y el resto queda pendiente en la cuenta. Ojo: una línea con descuento no se puede partir.",
+   "desde": 17.14,
+   "dur": 8.952,
+   "srcDesde": 12.627,
+   "srcHasta": 21.643,
+   "vel": 1.007,
+   "zoom": 1,
+   "zoomPrevio": 1.25,
+   "foco": null,
+   "voz": {
+    "archivo": "parcial-pendiente.wav",
+    "desde": 17.34,
+    "duracion": 8.401587
+   }
+  },
+  {
+   "id": "tarjeta",
+   "capitulo": "Tarjeta sin borrar el efectivo",
+   "texto": "Presiona Cobrar. El efectivo entra con el total. Si paga con tarjeta, toca Tarjeta y elige la terminal: la tarjeta reemplaza al efectivo, sin borrar nada.",
+   "desde": 26.092,
+   "dur": 11.524,
+   "srcDesde": 21.643,
+   "srcHasta": 33.232,
+   "vel": 1.006,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "tarjeta.wav",
+    "desde": 26.292,
+    "duracion": 10.97424
+   }
+  },
+  {
+   "id": "combinar",
+   "capitulo": null,
+   "texto": "Para combinar, escribe cuánto va con tarjeta: diez dólares. En el recuadro Falta aparece Completar con. Toca Efectivo, y el resto entra con un solo toque.",
+   "desde": 37.616,
+   "dur": 11.327,
+   "srcDesde": 33.232,
+   "srcHasta": 44.616,
+   "vel": 1.005,
+   "zoom": 1.15,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "combinar.wav",
+    "desde": 37.816,
+    "duracion": 10.776735
+   }
+  },
+  {
+   "id": "cobrar-parcial",
+   "capitulo": null,
+   "texto": "Cobra. La venta queda registrada, y con Seguir cobrando vuelves a la cuenta, con lo que quedó pendiente.",
+   "desde": 48.943,
+   "dur": 7.375,
+   "srcDesde": 44.616,
+   "srcHasta": 52.05,
+   "vel": 1.008,
+   "zoom": 1,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "cobrar-parcial.wav",
+    "desde": 49.143,
+    "duracion": 6.824762
+   }
+  },
+  {
+   "id": "mover",
+   "capitulo": "Mover parte de un platillo",
+   "texto": "Lo mismo al mover platillos a otra cuenta. En la orden, abre el menú de tres puntos, elige Mover platillos, marca la línea y presiona Mover.",
+   "desde": 56.317,
+   "dur": 9.792,
+   "srcDesde": 55.527,
+   "srcHasta": 65.331,
+   "vel": 1.001,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "mover.wav",
+    "desde": 56.517,
+    "duracion": 9.242041
+   }
+  },
+  {
+   "id": "mover-cuantos",
+   "capitulo": null,
+   "texto": "Ahora eliges cuántos mueves de cada uno: uno de tres. Toca la cuenta de destino, y presiona Mover.",
+   "desde": 66.109,
+   "dur": 7.414,
+   "srcDesde": 65.331,
+   "srcHasta": 72.808,
+   "vel": 1.008,
+   "zoom": 1.15,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "mover-cuantos.wav",
+    "desde": 66.309,
+    "duracion": 6.864444
+   }
+  },
+  {
+   "id": "dividir",
+   "capitulo": "Dividir entre personas",
+   "texto": "Si la mesa quiere pagar entre varios, en el cobro presiona Dividir entre personas. En Partes iguales eliges entre cuántos: tres. Los centavos se reparten solos.",
+   "desde": 73.524,
+   "dur": 11.331,
+   "srcDesde": 79.179,
+   "srcHasta": 90.525,
+   "vel": 1.001,
+   "zoom": 1,
+   "zoomPrevio": 1.15,
+   "foco": null,
+   "voz": {
+    "archivo": "dividir.wav",
+    "desde": 73.724,
+    "duracion": 10.781497
+   }
+  },
+  {
+   "id": "montos",
+   "capitulo": null,
+   "texto": "En Por montos, escribes lo que paga cada uno: si uno paga diez dólares, el otro paga el resto. Aquí seguimos con partes iguales: presiona Dividir.",
+   "desde": 84.855,
+   "dur": 10.425,
+   "srcDesde": 90.525,
+   "srcHasta": 101.017,
+   "vel": 1.006,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "montos.wav",
+    "desde": 85.055,
+    "duracion": 9.875057
+   }
+  },
+  {
+   "id": "persona1",
+   "capitulo": null,
+   "texto": "Se cobra una persona a la vez. La persona uno paga en efectivo con veinte dólares, y ves su cambio. Presiona Siguiente persona.",
+   "desde": 95.28,
+   "dur": 9.516,
+   "srcDesde": 101.017,
+   "srcHasta": 110.592,
+   "vel": 1.006,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "persona1.wav",
+    "desde": 95.48,
+    "duracion": 8.965805
+   }
+  },
+  {
+   "id": "persona2",
+   "capitulo": null,
+   "texto": "La persona dos paga con tarjeta de débito, y la tercera, con efectivo exacto. Al final, presiona Cobrar.",
+   "desde": 104.796,
+   "dur": 8.034,
+   "srcDesde": 110.592,
+   "srcHasta": 118.626,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "persona2.wav",
+    "desde": 104.996,
+    "duracion": 7.728435
+   }
+  },
+  {
+   "id": "documento",
+   "capitulo": null,
+   "texto": "Sale un solo documento por el total: un ticket, una factura o un crédito fiscal. Toca Ver ticket.",
+   "desde": 112.83,
+   "dur": 7.42,
+   "srcDesde": 120.02,
+   "srcHasta": 127.44,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "documento.wav",
+    "desde": 113.03,
+    "duracion": 7.11619
+   }
+  },
+  {
+   "id": "ticket",
+   "capitulo": null,
+   "texto": "La forma de pago sale por persona, con el efectivo recibido y el cambio de cada una. Si cada quien quiere su propia factura, sepáralas por platillos, como viste al inicio.",
+   "desde": 120.25,
+   "dur": 11.337,
+   "srcDesde": 127.44,
+   "srcHasta": 138.837,
+   "vel": 1.005,
+   "zoom": 1.35,
+   "zoomPrevio": 1,
+   "foco": {
+    "x": 720
+   },
+   "voz": {
+    "archivo": "ticket.wav",
+    "desde": 120.45,
+    "duracion": 10.786848
+   }
+  },
+  {
+   "id": "gaveta",
+   "capitulo": "Abrir gaveta",
+   "texto": "Para abrir la gaveta sin cobrar, presiona Abrir gaveta, junto a Cerrar caja. O usa el atajo Alt más G.",
+   "desde": 131.587,
+   "dur": 7.865,
+   "srcDesde": 143.467,
+   "srcHasta": 151.334,
+   "vel": 1,
+   "zoom": 1,
+   "zoomPrevio": 1.35,
+   "foco": null,
+   "voz": {
+    "archivo": "gaveta.wav",
+    "desde": 131.787,
+    "duracion": 7.314785
+   }
+  },
+  {
+   "id": "permiso",
+   "capitulo": null,
+   "texto": "Necesita el permiso Abrir la gaveta manualmente, que el administrador asigna al rol. También está en Gastos de caja. Y al cobrar, la gaveta se abre sola solo si hay efectivo.",
+   "desde": 139.452,
+   "dur": 11.884,
+   "srcDesde": 151.334,
+   "srcHasta": 163.281,
+   "vel": 1.005,
+   "zoom": 1,
+   "zoomPrevio": 1,
+   "foco": null,
+   "voz": {
+    "archivo": "permiso.wav",
+    "desde": 139.652,
+    "duracion": 11.33356
+   }
+  }
+ ],
+ "clics": [
+  11.593,
+  15.279,
+  26.792,
+  31.792,
+  32.778,
+  38.695,
+  45.232,
+  49.733,
+  52.172,
+  60.498,
+  62.119,
+  63.272,
+  64.558,
+  68.341,
+  70.671,
+  71.934,
+  75.919,
+  77.198,
+  80.88,
+  85.405,
+  86.132,
+  92.49,
+  93.619,
+  99.69,
+  100.559,
+  102.649,
+  106.653,
+  107.854,
+  111.59,
+  118.678,
+  134.029,
+  145.436
+ ],
+ "teclas": [
+  {
+   "t": 137.47,
+   "label": "Alt + G"
+  }
+ ],
+ "capitulos": [
+  {
+   "t": 5,
+   "label": "Cobrar parte de una línea"
+  },
+  {
+   "t": 26,
+   "label": "Tarjeta sin borrar el efectivo"
+  },
+  {
+   "t": 56,
+   "label": "Mover parte de un platillo"
+  },
+  {
+   "t": 73,
+   "label": "Dividir entre personas"
+  },
+  {
+   "t": 131,
+   "label": "Abrir gaveta"
+  }
+ ]
+}
